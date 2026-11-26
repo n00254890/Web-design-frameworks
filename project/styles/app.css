@@ -10,25 +10,28 @@
     --color-primary-teal: #174B55;
 
     --color-text-medium: #E5E1DD;
-    --color-background-light: #FFF0DA;
+    --color-background-light: #FEF8F0;
     --color-text-dark: #1C1305;
-    --color-text-light: #FEF8F0;
+    --color-text-light: #FFF0DA;
     --color-background-white: #ffff; 
 
     --color-accent-yellow: #F9C066;
     --color-accent-orange: #FA9A0B;
     --color-accent-deeporange: #EB7208;
+    --color-accent-dark: #66481C;
 
     
     /* TYPOGRAPHY */
     --font-display: "Atkinson Hyperlegible Next", sans-serif;
 
+    --text-quotemarks: 6.875rem;
     --text-h1: 3.16rem;
     --text-h2: 2.37rem;
     --text-h3: 1.78rem;
     --text-h4: 1.33rem;
     --text-p1: 1.25rem;
     --text-p2: 1.125rem;
+    --text-p3: 1rem;
 
     /* SPACING */
     --spacing-space-1: 8px;
@@ -46,7 +49,7 @@
     --spacing-space-40: 160px;
 
 
-    --radius-button: 15px;
+    --radius-button: 24px;
     --container-site: 1200px;
     --spacing-page: 20px;
     --radius-hero: 64px;
@@ -59,143 +62,613 @@
     /* BUTTON */
 
     .btn {
-        @apply rounded-button bg-accent-yellow
-               px-space-6 py-space-3 text-h4
-               shadow-none transition-all duration-300
-               hover:bg-accent-orange hover:shadow-md
-               active:bg-accent-deeporange active:shadow-xl
-               active:translate-y-0.5
-               focus-visible:outline-2
-               focus-visible:outline-offset-4
-               focus-visible:outline-primary-dark;
+        @apply inline-flex items-center justify-center
+                rounded-button bg-accent-yellow
+                px-space-6 py-space-3 text-h4
+                shadow-[inset_0_-6px_0_0_var(--color-accent-orange)]
+                transition-all duration-200
+                hover:bg-accent-orange
+                hover:shadow-[inset_0_-6px_0_0_var(--color-accent-deeporange)]
+                active:bg-accent-deeporange
+                active:shadow-[inset_0_-6px_0_0_var(--color-accent-dark)]
+                focus-visible:outline-2
+                focus-visible:outline-offset-4
+                focus-visible:outline-primary-dark;
     }
 
 
-    /* HEADER */
-
-    .site-header {
-        @apply w-full bg-primary-teal;
+    .btn-secondary {
+        @apply flex items-center justify-center
+                w-full rounded-button
+                border-[6px] border-accent-yellow
+                bg-transparent
+                px-space-2 py-space-2
+                text-text-light text-h4
+                whitespace-nowrap no-underline
+                transition-all duration-200
+                hover:border-accent-orange
+                hover:bg-accent-yellow
+                hover:text-text-dark
+                active:border-accent-deeporange
+                active:bg-accent-orange
+                active:text-text-dark
+                focus-visible:outline-2
+                focus-visible:outline-offset-4
+                focus-visible:outline-primary-dark;
     }
 
-
-    /* NAVBAR - MOBILE DEFAULT */
-
-    .navbar {
-        @apply mx-auto flex max-w-site flex-col
-               items-start gap-space-6
-               px-space-6 py-space-6;
-    }
-
-    .nav-logo {
-        @apply font-display text-h2 font-black
-               text-text-light no-underline;
-    }
-
-    .nav-links {
-        @apply flex w-full flex-wrap items-center
-               gap-x-space-12 gap-y-space-3;
-    }
-
-    .nav-link {
+    .link {
         @apply font-display text-p1 font-bold
                text-accent-yellow no-underline
-               transition-colors duration-200
+               transition-all duration-200
                hover:text-accent-orange
+               hover:underline hover:decoration-accent-yellow
+               hover:underline-offset-4
                active:text-accent-deeporange
+               active:underline active:decoration-accent-yellow
                focus-visible:outline-2
                focus-visible:outline-offset-4
                focus-visible:outline-accent-orange;
     }
 
+    /* HEADER */
 
-    /* NAVBAR - DESKTOP */
+    .site-header {
+        @apply w-full bg-primary-teal
+        sticky top-0 z-50;
+    }
 
-    @variant md {
-        .navbar {
-            @apply flex-row items-center
-                   justify-between px-space-6;
-        }
-
-        .nav-logo {
-            @apply text-h1;
-        }
-
-        .nav-links {
-            @apply w-auto gap-space-6;
-        }
-
-        .nav-link {
-            @apply text-h3;
-        }
+    main > section {
+        @apply mb-space-32;
     }
 
 
-    /* HERO - MOBILE DEFAULT */
+    /* MOBILE DEFAULT*/
+
+    /* NAVBAR - MOBILE */
+
+    .navbar {
+        @apply mx-auto flex max-w-site flex-col
+               items-start gap-space-3
+               px-space-3 py-space-3;
+    }
+
+    .nav-logo {
+        @apply flex items-center gap-space-3
+            font-display text-h2 font-black
+            text-text-light no-underline
+            whitespace-nowrap;
+    }
+
+    .nav-logo-img {
+        @apply w-16 h-18
+            shrink-0 object-contain;
+    }
+
+
+    .nav-links {
+        @apply flex w-full flex-wrap items-center
+               gap-x-space-6 gap-y-space-3;
+    }
+
+    /* HERO - MOBILE*/
 
     .hero {
         @apply mx-auto flex max-w-site flex-col;
     }
 
     .hero-image {
-        @apply order-1 w-full overflow-hidden;
+        @apply order-1 w-full overflow-hidden rounded-none;
     }
 
     .hero-image img {
-        @apply block aspect-video w-full object-cover;
+        @apply block aspect-video w-full object-cover rounded-none;
     }
 
     .hero-content {
-        @apply order-2 flex flex-col
-               px-space-6 py-space-10;
+        @apply order-2 flex flex-col items-center text-center
+               px-space-6 py-space-8;
     }
 
     .hero-content h1 {
-        @apply text-h1 font-bold leading-tight
-               text-center;
+        @apply text-h2 font-bold leading-tight;
     }
 
     .hero-content p {
-        @apply mt-space-4 text-p1 text-center;
+        @apply mt-space-6 text-p1;
     }
 
     .hero-content .btn {
-        @apply mt-space-6 flex w-full
-               items-center justify-center;
+        @apply mt-space-8 w-full text-h4;
     }
 
+    /* FEATURE CARDS MOBILE */
+
+    .features {
+        @apply mx-auto max-w-site
+               px-space-6;
+    }
+    .feature-grid {
+        @apply grid grid-cols-2
+        gap-x-space-4 gap-y-space-6;
+    }
+
+    .feature-card {
+        @apply flex flex-col
+               rounded-button 
+               bg-primary-teal 
+               p-space-4;
+    }
+    .feature-card img{
+        @apply w-space-8 h-space-8
+               object-contain;
+    }
+
+    .feature-card h2 {
+        @apply mt-space-2
+               text-h4 font-bold
+               text-text-light;
+    }
+
+    .feature-card h4 {
+        @apply mt-space-4 mb-space-3
+               text-p3 
+               text-text-light;
+    }
+    
+    .feature-card .btn-secondary {
+        @apply mt-auto text-p3;
+    }
+
+    /* logo card */
+
+    .feature-logo {
+        @apply flex items-center
+            justify-center
+            rounded-button
+            bg-primary-teal
+            p-space-4;
+    }   
+
+   .feature-logo img {
+        @apply w-full h-auto
+            object-contain;
+    } 
+
+    /* Quote section MOBILE*/
+
+    .quote-section {
+        @apply w-full
+               bg-primary-teal 
+               px-space-6 py-space-8;
+    }
+
+    .quote-content {
+        @apply mx-auto max-w-site 
+               flex flex-col 
+               items-center text-center;
+    }
+
+    .quote-content blockquote {
+        @apply flex items-start justify-center 
+        gap-space-3
+        text-text-light;
+    }
+
+    .quote-content blockquote p {
+        @apply text-h3 font-bold 
+               leading-tight;
+    }
+
+    .quote-mark {
+        @apply -mt-space-2
+                text-accent-orange
+                text-h1 font-bold;
+    }
+
+    .quote-author {
+        @apply mt-space-6
+               text-h4 font-bold 
+               text-accent-orange;
+    }
+
+    .quote-author span {
+        @apply text-p3 font-normal;
+    }
+
+    /* Get Connected section MOBILE */
+
+    .get-connected {
+        @apply mx-auto max-w-site
+               flex flex-col
+               gap-space-4
+               px-space-6;
+    }
+
+    .get-connected-img img {
+        @apply block aspect-video 
+               w-full object-cover
+               rounded-t-hero rounded-b-none;
+    }
+
+    .get-connected-content {
+        @apply order-2 flex flex-col
+               gap-space-6
+               px-space-2 py-space-4;
+    }
+
+    .get-connected-content h3 {
+        @apply text-h3 font-bold text-text-dark;
+    }
+
+
+    .get-connected-content p {
+        @apply mt-space-6 text-p2 text-text-dark;
+    }
+
+    .get-connected-content .btn {
+        @apply mt-space-8 w-full text-h4;
+    }
+
+    /* Statistics section MOBILE*/
+    .statistic {
+        @apply mx-auto max-w-site
+               px-space-4;
+    }
+
+    .statistic > h3 {
+        @apply text-h3 font-bold text-text-dark
+               mb-space-8;
+    }
+
+    .statistic-grid {
+        @apply grid grid-cols-4
+               items-stretch
+               gap-x-space-6 gap-y-space-20;
+    }
+
+    .statistic-card {
+        @apply col-span-4
+               flex flex-col    
+               overflow-hidden
+               rounded-t-hero rounded-b-none
+               bg-text-light;
+    }
+
+    .statistic-img img {
+        @apply block aspect-video w-full
+               object-cover rounded-t-hero;
+    }
+
+    .statistic-content h3 span {
+        @apply ml-space-2 
+               text-p1 font-normal;
+    }
+
+    .statistic-content h3{
+        @apply ml-space-2 
+               text-h3 font-bold
+               text-accent-deeporange;
+    }
+
+    .statistic-content {
+        @apply flex flex-col flex-1
+            gap-space-4
+            py-space-6 px-space-6;
+    }
+
+
+    .statistic-content p {
+        @apply text-p2 text-primary-teal;
+    }
+
+    .statistic-link {
+        @apply mt-auto text-p3 text-primary-dark
+               underline underline-offset-4;
+    }
+
+    /* Footer */
+    .site-footer {
+         @apply flex flex-col items-center
+                w-full bg-primary-teal
+                px-space-6 py-space-12
+                gap-space-10;
+    }
+    
+    .footer-logo-name {
+        @apply text-h2 font-bold
+               text-text-light;
+    }
+
+
+    .footer-links:last-child {
+        @apply items-end text-right;
+    }
+        
+    .footer-link-section {
+        @apply grid grid-cols-2
+               w-full gap-space-6;
+    }
+
+    .footer-links {
+        @apply flex flex-col items-start
+               gap-space-4
+    }
+
+    .footer-links h3 {
+        @apply text-h3 font-bold
+            text-text-light;
+    }
+
+
+    .footer-brand {
+        @apply flex flex-col items-center
+               w-full gap-space-6;
+    }
+
+    .footer-logo {
+        @apply w-space-20 h-auto 
+               object-contain;
+    }
+    
+    .footer-brand .btn{
+        @apply w-full;
+    }
+
+    .footer-copyright {
+        @apply text-p3 text-text-light 
+               text-center;
+    }
+    /* DESKTOP */
+
+    /* NAVBAR - DESKTOP */
+
+    @variant md {
+
+        main > section {
+            @apply mb-space-40;
+        }
+
+        .navbar {
+            @apply flex-row items-center
+                   justify-between px-space-6 py-space-4;
+        }
+
+        .nav-logo {
+            @apply text-h1;
+        }
+
+        .nav-logo-img {
+            @apply w-20 h-22;
+        }
+
+        .nav-links {
+            @apply w-auto gap-space-12;
+        }
+
+        .link {
+            @apply text-h3;
+        }
+    }
 
     /* HERO - DESKTOP */
 
     @variant md {
         .hero {
             @apply grid grid-cols-2 items-center
-                   gap-space-10 px-space-8 py-space-12;
+                   gap-space-12 px-space-8 py-space-32;
         }
 
-        .hero-image {
-            @apply order-2 rounded-t-hero;
+       .hero-image {
+            @apply order-2 rounded-t-hero rounded-b-none;
         }
 
         .hero-image img {
-            @apply rounded-hero-t-hero;
+            @apply rounded-t-hero rounded-b-none;
         }
 
         .hero-content {
-            @apply order-1 px-0 py-0;
+            @apply order-1 items-start text-left px-0 py-0;
         }
 
         .hero-content h1,
-        .hero-content p {
+        .hero-content h4 {
             @apply text-left;
         }
 
         .hero-content h1 {
-            @apply text-h2;
+            @apply text-h1;
         }
 
         .hero-content p {
-            @apply text-p2;
+            @apply text-h4 pr-space-20;
         }
+
+        .hero-content .btn {
+            @apply text-h3 w-1/2;
+        }
+    }
+
+    /* Feature cards DESKTOP */
+
+    @variant md {
+            
+        .feature-grid {
+            @apply grid-cols-3
+                gap-space-4;
+        }
+
+        .feature-card {
+            @apply p-space-6;
+        }
+
+        .feature-card h2{
+            @apply p-space-6 text-h2;
+        }
+
+        .feature-logo {
+            @apply hidden;
+        }
+        .feature-card h4 {
+            @apply text-h4;
+        }
+
+        .feature-card .btn-secondary {
+            @apply mt-space-6 text-h4 px-space-4 py-space-3;
+        }
+
+    }
+
+    /* Quote section DESKTOP*/
+
+    @variant md {
+
+        .quote-mark {
+            @apply text-quotemarks;
+        }
+
+        .quote-section {
+            @apply px-space-6 py-space-8;
+        }
+
+        .quote-content blockquote p {
+            @apply text-h1;
+        }
+
+        .quote-author {
+            @apply mt-space-10 text-h2;
+        }
+
+        .quote-author span {
+            @apply text-h3;
+        }
+    }
+
+     /* Get Connected section DESKTOP */
+
+     @variant md {
+        .get-connected {
+            @apply grid grid-cols-2
+                   items-center 
+                   gap-space-32
+                   px-space-8;
+        }
+
+        .get-connected-img {
+            @apply order-2 w-full
+                   rounded-tr-hero;
+        }
+        .get-connected-img img {
+            @apply w-full 
+                   object-cover
+                   rounded-tr-hero
+                   rounded-b-none;
+        }
+
+        .get-connected-content {
+            @apply order-1
+                flex flex-col
+                items-start
+                h-full
+                gap-space-6
+                px-3 py-0;
+        }
+        
+        .get-connected-content h3 {
+            @apply text-h2 font-bold;
+        }
+
+        .get-connected-content p {
+            @apply text-p1;
+        }
+
+        .get-connected-content .btn {
+            @apply mt-auto text-h3;
+        }
+     }
+
+       /* Statistics section DESKTOP*/
+    @variant md {
+
+         .statistic > h3 {
+            @apply text-h2;
+        }
+        
+        .statistic-grid {
+            @apply grid-cols-12;
+        }
+
+        .statistic-card {
+            @apply col-span-4;
+        }
+
+        .statistic-content h3{
+            @apply text-h2
+        }
+
+        .statistic-content h3 span{
+            @apply text-h4
+        }
+        .statistic-content p{
+            @apply text-h4
+        }
+
+    }
+
+       /* Footer DESKTOP */
+
+    @variant md {
+
+        .site-footer {
+            @apply grid grid-cols-3 items-start
+                   gap-x-space-10 gap-y-space-8
+                   px-space-32 py-space-16;
+        }
+        
+        .footer-logo-name {
+            @apply col-span-3 row-start-1 
+                   text-h1 text-center;
+        }
+
+        .footer-link-section {
+            @apply contents;
+        }
+
+        .footer-links {
+            @apply gap-space-6;
+        }
+
+        .footer-links:first-child {
+            @apply col-start-1 row-start-2;
+        }
+
+        .footer-links:last-child {
+            @apply col-start-3 row-start-2
+                   items-end text-right;
+        }
+            
+        .footer-links h3 {
+            @apply text-h2;
+        }
+
+        .footer-brand {
+            @apply col-start-2 row-start-2
+                   flex flex-col items-center
+                   justify-start gap-space-16;
+        }
+
+        .footer-logo {
+            @apply w-space-32 h-auto;
+        }
+
+        .footer-brand .btn {
+            @apply w-full;
+        }
+        
+        .footer-copyright {
+            @apply col-span-3 row-start-3 text-center;
+        }
+
     }
 
 }
