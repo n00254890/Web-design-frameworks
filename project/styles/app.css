@@ -52,14 +52,12 @@
 
     --radius-button: 24px;
     --container-site: 1200px;
-    --radius-hero: 64px 64px 0 0;
+    --radius-hero: 64px;
 }
 /* Dark Mode */
-[data-theme="dark"] {
-  --color-primary-dark: #0a2107;
-  --color-ink: #f0eee3;
-  --color-link: var(--color-green);
-}
+/* [data-theme="dark"] {
+??
+} */
 
 /* Utility classes */
 @layer components {
@@ -465,11 +463,11 @@
         }
 
         .hero-image {
-            @apply order-2 rounded-t-hero;
+            @apply order-2 rounded-t-hero rounded-b-none;
         }
 
         .hero-image img {
-            @apply rounded-hero-t-hero;
+            @apply rounded-t-hero rounded-b-none;
         }
 
         .hero-content {
