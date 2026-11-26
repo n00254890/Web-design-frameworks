@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Website</title>
+    <script>
+  // Set the theme before the page is painted, so there is no flash.
+  // Light is the default. If localStorage is blocked, stay light.
+  try {
+    var saved = localStorage.getItem("theme");
+    document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+  } catch (e) {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
@@ -27,6 +37,9 @@
             <a href="process.html" class="link">Process</a>
             <a href="how-it-works.html" class="link">About us</a>
             <a href="index.html" class="link">Help</a>
+            <button type="button" data-theme-toggle aria-pressed="false" class="btn">
+            Dark mode
+            </button>
         </div>
         
     </nav>
@@ -46,7 +59,7 @@
          </div>
         <!-- hero content -->
          <div class="hero-content">
-            <h1>Stay Close, <span class="text-primary-teal"> No Matter Where You Are</span></h1>
+            <h1>Stay Close, <span> No Matter Where You Are</span></h1>
 
             <p>
                 Keep up with family, share special moments and feel closer to the people you love.
@@ -247,6 +260,7 @@
         </div>
         <p class="footer-copyright">© 2025 Keepsake. All rights reserved.</p>
     </footer>
+    <script src="assets/theme.js" defer></script>
 </body>
 
 </html>

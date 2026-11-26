@@ -4,6 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Process</title>
+    <script>
+  // Set the theme before the page is painted, so there is no flash.
+  // Light is the default. If localStorage is blocked, stay light.
+  try {
+    var saved = localStorage.getItem("theme");
+    document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+  } catch (e) {
+    document.documentElement.dataset.theme = "light";
+  }
+</script>
     <link href="assets/app.css" rel="stylesheet">
 </head>
 <body class="min-h-screen flex flex-col bg-white text-gray-500">
