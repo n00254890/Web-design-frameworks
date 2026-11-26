@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @source "../docs";
+@custom-variant dark ([data-theme="dark"] &);
 
 @theme {
     /* COLOURS */
@@ -18,7 +19,6 @@
     --color-accent-yellow: #F9C066;
     --color-accent-orange: #FA9A0B;
     --color-accent-deeporange: #EB7208;
-    --color-accent-dark: #66481C;
 
     
     /* TYPOGRAPHY */
@@ -38,6 +38,7 @@
     --spacing-space-2: 10px;
     --spacing-space-3: 12px;
     --spacing-space-4: 16px;
+    --spacing-space-5: 20px;
     --spacing-space-6: 24px;
     --spacing-space-8: 32px;
     --spacing-space-10: 40px;
@@ -51,12 +52,16 @@
 
     --radius-button: 24px;
     --container-site: 1200px;
-    --spacing-page: 20px;
-    --radius-hero: 64px;
+    --radius-hero: 64px 64px 0 0;
 }
+/* Dark Mode */
+[data-theme="dark"] {
+  --color-primary-dark: #0a2107;
+  --color-ink: #f0eee3;
+  --color-link: var(--color-green);
+}
+
 /* Utility classes */
-
-
 @layer components {
 
     /* BUTTON */
@@ -459,12 +464,12 @@
                    gap-space-12 px-space-8 py-space-32;
         }
 
-       .hero-image {
-            @apply order-2 rounded-t-hero rounded-b-none;
+        .hero-image {
+            @apply order-2 rounded-t-hero;
         }
 
         .hero-image img {
-            @apply rounded-t-hero rounded-b-none;
+            @apply rounded-hero-t-hero;
         }
 
         .hero-content {
