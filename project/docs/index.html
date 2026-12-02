@@ -1,266 +1,741 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+
+    <title>Keepsake | Stay Close, No Matter Where You Are</title>
+
+    <!-- Set the theme before the page is painted -->
     <script>
-  // Set the theme before the page is painted, so there is no flash.
-  // Light is the default. If localStorage is blocked, stay light.
-  try {
-    var saved = localStorage.getItem("theme");
-    document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
-  } catch (e) {
-    document.documentElement.dataset.theme = "light";
-  }
-</script>
+        try {
+            const saved = localStorage.getItem("theme");
+
+            document.documentElement.dataset.theme =
+                saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind CSS -->
     <link href="assets/app.css" rel="stylesheet">
+
 </head>
+
 <body class="bg-background-light font-display text-text-dark">
 
-    <!-- header -->
-<header class="site-header">
+    <!-- HEADER -->
 
-    <!-- nav bar -->
-    <nav class="navbar" aria-label="Main navigation">
+    <header class="sticky top-0 z-50 w-full bg-primary-teal">
 
-        <!-- logo -->
-         <a href="index.html" class="nav-logo">
-            <img src="assets/images/Keepsake_logo.png" alt="Keepsake Logo" class="nav-logo-img">Keepsake</a>
+        <nav
+            class="mx-auto flex max-w-site flex-col
+                   items-start gap-space-3
+                   px-space-3 py-space-3
+                   md:flex-row md:items-center
+                   md:justify-between
+                   md:px-space-6 md:py-space-4"
+            aria-label="Main navigation"
+        >
 
-         <!-- Nav links -->
-        <div class="nav-links">
-            <a href="index.html" class="link">Features</a>
-            <a href="process.html" class="link">Process</a>
-            <a href="how-it-works.html" class="link">About us</a>
-            <a href="index.html" class="link">Help</a>
-            <button type="button" data-theme-toggle aria-pressed="false" class="btn">
-            Dark mode
-            </button>
-        </div>
-        
-    </nav>
-    
-</header>
+            <!-- LOGO -->
 
-    <!-- hero  -->
+            <a href="index.html" class="nav-logo md:text-h1">
+
+                <img
+                    src="assets/images/Keepsake_logo.png"
+                    alt=""
+                    aria-hidden="true"
+                    class="h-18 w-16 shrink-0 object-contain
+                           md:h-22 md:w-20"
+                >
+
+                Keepsake
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <div
+                class="flex w-full flex-wrap items-center
+                       gap-x-space-6 gap-y-space-3
+                       md:w-auto md:gap-space-12"
+            >
+
+                <a href="index.html" class="link md:text-h3">
+                    Features
+                </a>
+
+                <a href="process.html" class="link md:text-h3">
+                    Process
+                </a>
+
+                <a href="how-it-works.html" class="link md:text-h3">
+                    About us
+                </a>
+
+                <a href="index.html" class="link md:text-h3">
+                    Help
+                </a>
+
+                <button
+                    type="button"
+                    data-theme-toggle
+                    aria-pressed="false"
+                    class="btn"
+                >
+                    Dark mode
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+
     <main>
 
-        <section class="hero">
+        <!-- HERO SECTION -->
 
-        <!-- hero image -->
-         <div class="hero-image">
-            <img src="assets/images/Family-hero.jpg"
-            alt="family holding hands">
+        <section
+            class="mx-auto flex max-w-site flex-col mb-space-32
+                   md:grid md:grid-cols-2 md:items-center
+                   md:gap-space-12 md:px-space-8 md:py-space-32 md:mb-space-40"
+        >
 
-         </div>
-        <!-- hero content -->
-         <div class="hero-content">
-            <h1>Stay Close, <span> No Matter Where You Are</span></h1>
+            <!-- HERO IMAGE -->
 
-            <p>
-                Keep up with family, share special moments and feel closer to the people you love.
-            </p>
+            <div
+                class="order-1 w-full overflow-hidden
+                       md:order-2 md:rounded-t-hero"
+            >
 
-            <a href="how-it-works.html" class="btn mt-space-6">Sign up</a>
-         </div>
+                <img
+                    src="assets/images/Family-hero.jpg"
+                    alt="Family holding hands"
+                    class="block aspect-video w-full
+                           rounded-none object-cover
+                           dark:saturate-50
+                           md:rounded-t-hero"
+                >
 
-        </section>
+            </div>
 
-        <section class="features">
-            <div class="feature-grid">
+            <!-- HERO CONTENT -->
 
-                <!-- family card -->
-                 <article class="feature-card">
+            <div
+                class="order-2 flex flex-col
+                       items-center px-space-6 py-space-8
+                       text-center
+                       md:order-1 md:items-start
+                       md:px-0 md:py-0 md:text-left"
+            >
 
-                    <img src="assets/images/home-heart.png"
-                    alt="house with a heart"
-                    aria-hidden="true">
+                <h1 class="text-h2 font-bold leading-tight md:text-h1">
 
-                <h2>Family</h2>
+                    Stay Close,
 
-                <h4>Bring your family together in one place</h4>
+                    <span class="text-primary-dark">
+                        No Matter Where You Are
+                    </span>
 
-                <a href="how-it-works.html" class="btn-secondary">Find out more</a>
+                </h1>
 
-                 </article>
+                <p class="mt-space-6 text-p1 md:pr-space-20 md:text-h4">
 
-                 <!-- Memories card -->
-                <article class="feature-card">
-                    
-                    <img src="assets/images/cloud.png"
-                    alt="thought bubble"
-                    aria-hidden="true">
+                    Keep up with family, share special moments
+                    and feel closer to the people you love.
 
-                <h2>Memories</h2>
+                </p>
 
-                <h4>Look back on your favourite moments.</h4>
-
-                <a href="how-it-works.html" class="btn-secondary">Find out more</a>
-
-                 </article>
-
-                  <!-- Connection card -->
-                <article class="feature-card">
-                    
-                    <img src="assets/images/hand-heart.png"
-                    alt="hand holding heart"
-                    aria-hidden="true">
-
-                <h2>Connection</h2>
-
-                <h4>See whats new with the people closest to you.</h4>
-
-                <a href="how-it-works.html" class="btn-secondary">Find out more</a>
-
-                 </article>
-                
-                 <!-- mobile only card -->
-                  <div class="feature-logo md:hidden">
-                    <img src="assets/images/Keepsake_logo.png" 
-                        alt="keepsake logo">
-                  </div>
+                <a
+                    href="how-it-works.html"
+                    class="btn mt-space-8 w-full md:w-1/2 md:text-h3"
+                >
+                    Sign up
+                </a>
 
             </div>
 
         </section>
 
-            <!-- Quote section -->
-        <section class="quote-section">
+        <!-- FEATURES SECTION -->
 
-            <div class="quote-content">
+        <section class="mx-auto max-w-site px-space-6 mb-space-32 md:mb-space-40">
 
-                <blockquote> 
+            <div
+                class="grid grid-cols-2
+                       gap-x-space-4 gap-y-space-6
+                       md:grid-cols-3 md:gap-space-4"
+            >
 
-                    <span class="quote-mark">"</span>
-                        <p>
-                            It's Lovely to feel part of my family's everyday lives, wherever they may be.
-                        </p>
-                    <span class="quote-mark">"</span>
+                <!-- FAMILY CARD -->
+
+                <article class="feature-card md:p-space-6">
+
+                    <img
+                        src="assets/images/home-heart.png"
+                        alt=""
+                        aria-hidden="true"
+                        class="h-space-8 w-space-8 object-contain"
+                    >
+
+                    <h2
+                        class="mt-space-2 text-h4 font-bold
+                               text-text-light md:p-space-6 md:text-h2"
+                    >
+                        Family
+                    </h2>
+
+                    <h3
+                        class="mb-space-3 mt-space-4
+                               text-p3 text-text-light md:text-h4"
+                    >
+                        Bring your family together in one place
+                    </h3>
+
+                    <a
+                        href="how-it-works.html"
+                        class="btn-secondary mt-auto text-p3
+                               md:mt-space-6 md:px-space-4
+                               md:py-space-3 md:text-h4"
+                    >
+                        Find out more
+                    </a>
+
+                </article>
+
+                <!-- MEMORIES CARD -->
+
+                <article class="feature-card md:p-space-6">
+
+                    <img
+                        src="assets/images/cloud.png"
+                        alt=""
+                        aria-hidden="true"
+                        class="h-space-8 w-space-8 object-contain"
+                    >
+
+                    <h2
+                        class="mt-space-2 text-h4 font-bold
+                               text-text-light md:p-space-6 md:text-h2"
+                    >
+                        Memories
+                    </h2>
+
+                    <h3
+                        class="mb-space-3 mt-space-4
+                               text-p3 text-text-light md:text-h4"
+                    >
+                        Look back on your favourite moments.
+                    </h3>
+
+                    <a
+                        href="how-it-works.html"
+                        class="btn-secondary mt-auto text-p3
+                               md:mt-space-6 md:px-space-4
+                               md:py-space-3 md:text-h4"
+                    >
+                        Find out more
+                    </a>
+
+                </article>
+
+                <!-- CONNECTION CARD -->
+
+                <article class="feature-card md:p-space-6">
+
+                    <img
+                        src="assets/images/hand-heart.png"
+                        alt=""
+                        aria-hidden="true"
+                        class="h-space-8 w-space-8 object-contain"
+                    >
+
+                    <h2
+                        class="mt-space-2 text-h4 font-bold
+                               text-text-light md:p-space-6 md:text-h2"
+                    >
+                        Connection
+                    </h2>
+
+                    <h3
+                        class="mb-space-3 mt-space-4
+                               text-p3 text-text-light md:text-h4"
+                    >
+                        See what's new with the people closest to you.
+                    </h3>
+
+                    <a
+                        href="how-it-works.html"
+                        class="btn-secondary mt-auto text-p3
+                               md:mt-space-6 md:px-space-4
+                               md:py-space-3 md:text-h4"
+                    >
+                        Find out more
+                    </a>
+
+                </article>
+
+                <!-- MOBILE LOGO -->
+
+                <div
+                    class="flex items-center justify-center
+                           rounded-button bg-primary-teal
+                           p-space-4 md:hidden"
+                >
+
+                    <img
+                        src="assets/images/Keepsake_logo.png"
+                        alt="Keepsake logo"
+                        class="h-auto w-full object-contain"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- QUOTE SECTION -->
+
+        <section
+            class="w-full bg-primary-teal
+                   px-space-6 py-space-8 mb-space-32
+                   md:px-space-6 md:py-space-8 md:mb-space-40"
+        >
+
+            <div
+                class="mx-auto flex max-w-site flex-col
+                       items-center text-center"
+            >
+
+                <blockquote
+                    class="flex items-start justify-center
+                           gap-space-3 text-text-light"
+                >
+
+                    <span
+                        class="-mt-space-2 text-h1
+                               font-bold text-accent-orange
+                               md:text-quotemarks"
+                        aria-hidden="true"
+                    >
+                        "
+                    </span>
+
+                    <p
+                        class="text-h3 font-bold leading-tight
+                               md:text-h1"
+                    >
+                        It's lovely to feel part of my family's
+                        everyday lives, wherever they may be.
+                    </p>
+
+                    <span
+                        class="-mt-space-2 text-h1
+                               font-bold text-accent-orange
+                               md:text-quotemarks"
+                        aria-hidden="true"
+                    >
+                        "
+                    </span>
 
                 </blockquote>
-                <p class="quote-author">- Jean <span>78</span> </p>
+
+                <p
+                    class="mt-space-6 text-h4 font-bold
+                           text-accent-orange
+                           md:mt-space-10 md:text-h2"
+                >
+                    - Jean
+
+                    <span class="text-p3 font-normal md:text-h3">
+                        78
+                    </span>
+                </p>
 
             </div>
 
         </section>
 
-        <!-- Get connected section -->
+        <!-- GET CONNECTED SECTION -->
 
-        <section class="get-connected">
+        <section
+            class="mx-auto flex max-w-site flex-col
+                   gap-space-4 px-space-6 mb-space-32
+                   md:grid md:grid-cols-2 md:items-center
+                   md:gap-space-32 md:px-space-8 md:mb-space-40"
+        >
 
-            <div class="get-connected-img">
+            <!-- IMAGE -->
 
-                <img src="assets/images/nmam.jpg"
-                alt="family smiling">
+            <div class="order-1 w-full md:order-2 md:rounded-tr-hero">
+
+                <img
+                    src="assets/images/nmam.jpg"
+                    alt="Family smiling together"
+                    class="block aspect-video w-full
+                           rounded-t-hero rounded-b-none
+                           object-cover dark:saturate-50
+                           md:rounded-tr-hero"
+                >
 
             </div>
-            <!-- main content -->
-             
-             <div class="get-connected-content">
-                <h3>Never Miss a Moment</h3>
-                <p>Life is full of little moments worth sharing. Keep up with birthdays, family photos and everyday moments, wherever life takes you.</p>
-                <a href="how-it-works.html" class="btn">
+
+            <!-- CONTENT -->
+
+            <div
+                class="order-2 flex flex-col gap-space-6
+                       px-space-2 py-space-4
+                       md:order-1 md:h-full
+                       md:items-start md:px-3 md:py-0"
+            >
+
+                <h2
+                    class="text-h3 font-bold text-text-dark
+                           md:text-h2"
+                >
+                    Never Miss a Moment
+                </h2>
+
+                <p class="mt-space-6 text-p2 text-text-dark md:text-p1">
+
+                    Life is full of little moments worth sharing.
+                    Keep up with birthdays, family photos and
+                    everyday moments, wherever life takes you.
+
+                </p>
+
+                <a
+                    href="how-it-works.html"
+                    class="btn mt-space-8 w-full md:mt-auto md:text-h3"
+                >
                     Get Connected
                 </a>
 
             </div>
- 
+
         </section>
 
-        <!-- Why we do it section -->
+        <!-- STATISTICS SECTION -->
 
-        <section class="statistic">
+        <section class="mx-auto max-w-site px-space-4 mb-space-32 md:mb-space-40">
 
-            <h3>Why We Do It</h3>
-            <div class="statistic-grid">
+            <h2
+                class="mb-space-8 text-h3 font-bold
+                       text-text-dark md:text-h2"
+            >
+                Why We Do It
+            </h2>
 
-                <div class="statistic-card">
-                    
-                    <div class="statistic-img">
-                        <img src="assets/images/statistic-1.jpg"
-                        alt="family looking at an ipad">
+            <div
+                class="grid grid-cols-4 items-stretch
+                       gap-x-space-6 gap-y-space-20
+                       md:grid-cols-12"
+            >
+
+                <!-- STATISTIC 1 -->
+
+                <article
+                    class="col-span-4 flex flex-col
+                           overflow-hidden rounded-t-hero
+                           rounded-b-none bg-text-light
+                           dark:bg-primary-darkest"
+                >
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="assets/images/statistic-1.jpg"
+                            alt="Family looking at a tablet"
+                            class="block aspect-video w-full
+                                   rounded-t-hero object-cover
+                                   dark:saturate-50"
+                        >
+
                     </div>
 
-                    <div class="statistic-content">
-                        <h3>3342<span>km</span></h3>
-                        <p>The average distance a modern family spans worldwide.</p>
-                        <a href="" class="statistic-link">according to OnePolls 2020 survey</a>
-                    
-                    </div>
-                
-                </div>
+                    <div
+                        class="flex flex-1 flex-col gap-space-4
+                               px-space-6 py-space-6"
+                    >
 
-                <div class="statistic-card">
-                    
-                    <div class="statistic-img">
-                        <img src="assets/images/statistic-2.jpg"
-                        alt="Hands on a tree branch">
+                        <h3
+                            class="ml-space-2 text-h3 font-bold
+                                   text-accent-deeporange md:text-h2"
+                        >
+                            3342<span class="ml-space-2 text-p1 font-normal md:text-h4">km</span>
+                        </h3>
+
+                        <p
+                            class="text-p2 text-primary-teal
+                                   dark:text-primary-light md:text-h4"
+                        >
+                            The average distance a modern family
+                            spans worldwide.
+                        </p>
+
+                        <a
+                            href="https://www.studyfinds.org/"
+                            class="mt-auto text-p3 text-primary-dark
+                                   underline underline-offset-4
+                                   dark:text-primary-light"
+                        >
+                            According to OnePoll's 2020 survey
+                        </a>
+
                     </div>
 
-                    <div class="statistic-content">
-                        <h3>1<span>in </span>4</h3>
-                        <p>Older adults experience social isolation</p>
-                        <a href="" class="statistic-link">according to WHO's 2025 survey</a>
-                    
-                    </div>
-                
-                </div>
+                </article>
 
-                <div class="statistic-card">
-                    
-                    <div class="statistic-img">
-                        <img src="assets/images/statistic-3.jpg"
-                        alt="Happy elderly woman looking at phone">
+                <!-- STATISTIC 2 -->
+
+                <article
+                    class="col-span-4 flex flex-col
+                           overflow-hidden rounded-t-hero
+                           rounded-b-none bg-text-light
+                           dark:bg-primary-darkest"
+                >
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="assets/images/statistic-2.jpg"
+                            alt="Hands resting on a tree branch"
+                            class="block aspect-video w-full
+                                   rounded-t-hero object-cover
+                                   dark:saturate-50"
+                        >
+
                     </div>
 
-                    <div class="statistic-content">
-                        <h3>87<span>%</span></h3>
-                        <p>The average distance a modern family spans worldwide</p>
-                        <a href="" class="statistic-link">according to OECD's 2025 survey</a>
-                    
+                    <div
+                        class="flex flex-1 flex-col gap-space-4
+                               px-space-6 py-space-6"
+                    >
+
+                        <h3
+                            class="ml-space-2 text-h3 font-bold
+                                   text-accent-deeporange md:text-h2"
+                        >
+                            1<span class="ml-space-2 text-p1 font-normal md:text-h4">in 4</span>
+                        </h3>
+
+                        <p
+                            class="text-p2 text-primary-teal
+                                   dark:text-primary-light md:text-h4"
+                        >
+                            Older adults experience social isolation.
+                        </p>
+
+                        <a
+                            href="https://www.who.int/"
+                            class="mt-auto text-p3 text-primary-dark
+                                   underline underline-offset-4
+                                   dark:text-primary-light"
+                        >
+                            According to WHO's 2025 survey
+                        </a>
+
                     </div>
-                
-                </div>
-           
+
+                </article>
+
+                <!-- STATISTIC 3 -->
+
+                <article
+                    class="col-span-4 flex flex-col
+                           overflow-hidden rounded-t-hero
+                           rounded-b-none bg-text-light
+                           dark:bg-primary-darkest"
+                >
+
+                    <div class="overflow-hidden">
+
+                        <img
+                            src="assets/images/statistic-3.jpg"
+                            alt="Older woman smiling while looking at a phone"
+                            class="block aspect-video w-full
+                                   rounded-t-hero object-cover
+                                   dark:saturate-50"
+                        >
+
+                    </div>
+
+                    <div
+                        class="flex flex-1 flex-col gap-space-4
+                               px-space-6 py-space-6"
+                    >
+
+                        <h3
+                            class="ml-space-2 text-h3 font-bold
+                                   text-accent-deeporange md:text-h2"
+                        >
+                            87<span class="ml-space-2 text-p1 font-normal md:text-h4">%</span>
+                        </h3>
+
+                        <p
+                            class="text-p2 text-primary-teal
+                                   dark:text-primary-light md:text-h4"
+                        >
+                            The average distance a modern family
+                            spans worldwide.
+                        </p>
+
+                        <a
+                            href="https://www.oecd.org/"
+                            class="mt-auto text-p3 text-primary-dark
+                                   underline underline-offset-4
+                                   dark:text-primary-light"
+                        >
+                            According to OECD's 2025 survey
+                        </a>
+
+                    </div>
+
+                </article>
+
             </div>
-        
+
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
+    <!-- FOOTER -->
 
-        <h2 class="footer-logo-name">Keepsake</h2>
-        <div class="footer-link-section">
+    <footer
+        class="flex w-full flex-col items-center
+               gap-space-10 bg-primary-teal
+               px-space-6 py-space-12
+               md:grid md:grid-cols-3 md:items-start
+               md:gap-x-space-10 md:gap-y-space-8
+               md:px-space-32 md:py-space-16"
+    >
 
-            <div class="footer-links col-start-1">
-                <h3>About us</h3>
-                <a href="process.html" class="link">Process</a>
-                <a href="features.html" class="link">Features</a>
-                <a href="blog.html" class="link">Blog</a>
+        <!-- FOOTER TITLE -->
+
+        <h2
+            class="text-h2 font-bold text-text-light
+                   md:col-span-3 md:row-start-1
+                   md:text-center md:text-h1"
+        >
+            Keepsake
+        </h2>
+
+        <!-- FOOTER LINKS -->
+
+        <div class="grid w-full grid-cols-2 gap-space-6 md:contents">
+
+            <!-- ABOUT LINKS -->
+
+            <div
+                class="flex flex-col items-start gap-space-4
+                       md:col-start-1 md:row-start-2 md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    About us
+                </h3>
+
+                <a href="process.html" class="link">
+                    Process
+                </a>
+
+                <a href="features.html" class="link">
+                    Features
+                </a>
+
+                <a href="blog.html" class="link">
+                    Blog
+                </a>
+
             </div>
 
-            <div class="footer-links col-start-3">
-                <h3>Support</h3>
-                <a href="accessibilty.html" class="link">Accessibilty</a>
-                <a href="privacy.html" class="link">Privacy</a>
-                <a href="help.html" class="link">Help</a>
+            <!-- SUPPORT LINKS -->
+
+            <div
+                class="flex flex-col items-end gap-space-4
+                       text-right
+                       md:col-start-3 md:row-start-2
+                       md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    Support
+                </h3>
+
+                <a href="accessibilty.html" class="link">
+                    Accessibility
+                </a>
+
+                <a href="privacy.html" class="link">
+                    Privacy
+                </a>
+
+                <a href="help.html" class="link">
+                    Help
+                </a>
+
             </div>
 
         </div>
-        <div class="footer-brand">
-            <img src="assets/images/Keepsake_logo.png"
-                 alt="Keepsake logo" class="footer-logo">
-            <a href="get-started.html" class="btn">Sign up</a>
+
+        <!-- FOOTER BRAND -->
+
+        <div
+            class="flex w-full flex-col items-center
+                   gap-space-6
+                   md:col-start-2 md:row-start-2
+                   md:justify-start md:gap-space-16"
+        >
+
+            <img
+                src="assets/images/Keepsake_logo.png"
+                alt="Keepsake logo"
+                class="h-auto w-space-20 object-contain
+                       md:w-space-32"
+            >
+
+            <a href="get-started.html" class="btn w-full">
+                Sign up
+            </a>
+
         </div>
-        <p class="footer-copyright">© 2025 Keepsake. All rights reserved.</p>
+
+        <!-- COPYRIGHT -->
+
+        <p
+            class="text-center text-p3 text-text-light
+                   md:col-span-3 md:row-start-3"
+        >
+            © 2025 Keepsake. All rights reserved.
+        </p>
+
     </footer>
+
+    <!-- THEME SCRIPT -->
+
     <script src="assets/theme.js" defer></script>
+
 </body>
 
 </html>
