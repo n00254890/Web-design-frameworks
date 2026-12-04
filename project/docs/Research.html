@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keepsake | Stay Close, No Matter Where You Are</title>
+
+    <!-- Set the theme before the page is painted -->
+    <script>
+        try {
+            const saved = localStorage.getItem("theme");
+
+            document.documentElement.dataset.theme =
+                saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind CSS -->
+    <link href="assets/app.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-background-light font-display text-text-dark">
+
+    <!-- HEADER -->
+
+    <header class="sticky top-0 z-50 w-full bg-primary-teal">
+
+        <nav
+            class="mx-auto flex max-w-site flex-col
+                   items-start gap-space-3
+                   px-space-3 py-space-3
+                   md:flex-row md:items-center
+                   md:justify-between
+                   md:px-space-6 md:py-space-4"
+            aria-label="Main navigation"
+        >
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="nav-logo md:text-h1">
+
+                <img
+                    src="assets/images/Keepsake_logo.png"
+                    alt=""
+                    aria-hidden="true"
+                    class="h-18 w-16 shrink-0 object-contain
+                           md:h-22 md:w-20"
+                >
+
+                Keepsake
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <div
+                class="flex w-full flex-wrap items-center
+                       gap-x-space-6 gap-y-space-3
+                       md:w-auto md:gap-space-12"
+            >
+
+                <a href="index.html" class="link md:text-h3">
+                    Features
+                </a>
+
+                <a href="Research.html" class="link md:text-h3">
+                    Research
+                </a>
+
+                <a href="Design.html" class="link md:text-h3">
+                    Design
+                </a>
+
+                <a href="index.html" class="link md:text-h3">
+                    Help
+                </a>
+
+                <button
+                    type="button"
+                    data-theme-toggle
+                    aria-pressed="false"
+                    class="btn"
+                >
+                    Dark mode
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+     <!-- OVERVIEW -->
+    <section class=flex w-full flex-col gap-space-32">
+        <div class="flex w-full flex-col items-center gap-space-10 px-space-8 py-space-12 md:px-space-32 md:py-space-16">
+            <img 
+                src="assets/images/keepsake_overview_img.png" 
+                alt="Research image" 
+                class="w-full h-auto object-cover">
+                <p class="text-text-dark text-p3 md:text-h3">
+                    Keepsake is a family connection app designed to help older adults and people who are less confident with technology stay connected with their loved ones, no matter the distance. 
+                    Through a simple, welcoming design with clear navigation and easy-to-use features, Keepsake aims to help users share memories, keep up with family updates and feel closer to the people who matter most.
+                    My project focuses on designing an accessible interface that supports independence while reducing the stress that can come with using unfamiliar technology
+                </p>
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer
+        class="flex w-full flex-col items-center
+               gap-space-10 bg-primary-teal
+               px-space-6 py-space-12
+               md:grid md:grid-cols-3 md:items-start
+               md:gap-x-space-10 md:gap-y-space-8
+               md:px-space-32 md:py-space-16"
+    >
+
+        <!-- FOOTER TITLE -->
+
+        <h2
+            class="text-h2 font-bold text-text-light
+                   md:col-span-3 md:row-start-1
+                   md:text-center md:text-h1"
+        >
+            Keepsake
+        </h2>
+
+        <!-- FOOTER LINKS -->
+
+        <div class="grid w-full grid-cols-2 gap-space-6 md:contents">
+
+            <!-- ABOUT LINKS -->
+
+            <div
+                class="flex flex-col items-start gap-space-4
+                       md:col-start-1 md:row-start-2 md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    About us
+                </h3>
+
+                <a href="process.html" class="link">
+                    Process
+                </a>
+
+                <a href="features.html" class="link">
+                    Features
+                </a>
+
+                <a href="blog.html" class="link">
+                    Blog
+                </a>
+
+            </div>
+
+            <!-- SUPPORT LINKS -->
+
+            <div
+                class="flex flex-col items-end gap-space-4
+                       text-right
+                       md:col-start-3 md:row-start-2
+                       md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    Support
+                </h3>
+
+                <a href="accessibilty.html" class="link">
+                    Accessibility
+                </a>
+
+                <a href="privacy.html" class="link">
+                    Privacy
+                </a>
+
+                <a href="help.html" class="link">
+                    Help
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BRAND -->
+
+        <div
+            class="flex w-full flex-col items-center
+                   gap-space-6
+                   md:col-start-2 md:row-start-2
+                   md:justify-start md:gap-space-16"
+        >
+
+            <img
+                src="assets/images/Keepsake_logo.png"
+                alt="Keepsake logo"
+                class="h-auto w-space-20 object-contain
+                       md:w-space-32"
+            >
+
+            <a href="get-started.html" class="btn w-full">
+                Sign up
+            </a>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+
+        <p
+            class="text-center text-p3 text-text-light
+                   md:col-span-3 md:row-start-3"
+        >
+            © 2025 Keepsake. All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- THEME SCRIPT -->
+
+    <script src="assets/theme.js" defer></script>
+
+</body>
+
+</html>
