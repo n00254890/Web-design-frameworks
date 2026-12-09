@@ -151,27 +151,45 @@
 
     .link {
         @apply font-display text-p1 font-bold
+               md:text-h3
                text-accent-yellow no-underline
                transition-all duration-200
                hover:text-accent-orange
                hover:underline hover:decoration-accent-yellow
-               hover:underline-offset-4
+               hover:underline-offset-8
                active:text-accent-deeporange
                active:underline active:decoration-accent-yellow
                focus-visible:outline-2
                focus-visible:outline-offset-4
                focus-visible:outline-accent-orange;
     }
+    .link-active {
+    @apply underline decoration-accent-yellow underline-offset-8;
+}
 
-    /* MOBILE DEFAULT*/
 
-    /* NAVBAR - MOBILE */
+    /* NAVBAR */
+
+    .nav {
+       @apply mx-auto flex max-w-site flex-col
+            items-start gap-space-3
+            px-space-3 py-space-3
+            md:flex-row md:items-center
+            md:justify-between
+            md:px-space-6 md:py-space-4
+    }
 
     .nav-logo {
         @apply flex items-center gap-space-3
             font-display text-h2 font-black
             text-text-light no-underline
             whitespace-nowrap;
+    }
+
+    .nav-link {
+    @apply flex w-full flex-wrap items-center
+           gap-x-space-6 gap-y-space-3
+           md:w-auto md:gap-space-12
     }
 
     .feature-card {
@@ -181,5 +199,58 @@
                p-space-4;
     }
 
+/* process */
+
+    .nav-secondary {
+    @apply absolute right-space-6 top-full z-50
+           flex w-80 flex-col items-start
+           gap-space-4
+           rounded-b-[2rem]
+           bg-primary-teal
+           p-space-6
+           shadow-lg
+           md:w-96;
     }
 
+    #skip-arrow {
+    @apply inline-block transition-transform duration-200;
+    }
+
+    #skip-to-toggle[aria-expanded="true"] #skip-arrow {
+        @apply rotate-180;
+    }
+
+
+    .figjam-viewer {
+    width: 100%;
+    height: 600px;
+    background-color: #f3f4f6;
+    }
+
+    @media (min-width: 768px) {
+    .figjam-viewer {
+        height: 750px;
+    }
+    }
+
+    .figjam-board {
+        width: 100%;
+    }
+
+    .figjam-board [data-open-board] {
+        display: block;
+        margin-inline: auto;
+    }
+
+    .figjam-board [data-board-viewer] {
+        width: 100%;
+    }
+
+    .research-section {
+    @apply 
+          flex w-full flex-col items-center
+           gap-space-6
+           mb-space-16
+           md:mb-space-32;
+    }
+}

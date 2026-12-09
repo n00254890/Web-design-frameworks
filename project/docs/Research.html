@@ -2,10 +2,11 @@
 <html lang="en">
 
 <head>
+     <link rel="icon" type="image/png" href="assets/images/home-heart.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Keepsake | Stay Close, No Matter Where You Are</title>
+    <title>Keepsake</title>
 
     <!-- Set the theme before the page is painted -->
     <script>
@@ -36,21 +37,27 @@
     <!-- Tailwind CSS -->
     <link href="assets/app.css" rel="stylesheet">
 
+    <!-- Openseadragon js library css -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.css">
+
+    <!-- OpenSeadragon JavaScript -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"
+        defer
+    ></script>
+
 </head>
 
 <body class="bg-background-light font-display text-text-dark">
 
     <!-- HEADER -->
 
-    <header class="sticky top-0 z-50 w-full bg-primary-teal">
+    <header class="sticky top-0 z-50 w-full bg-primary-teal relative">
 
         <nav
-            class="mx-auto flex max-w-site flex-col
-                   items-start gap-space-3
-                   px-space-3 py-space-3
-                   md:flex-row md:items-center
-                   md:justify-between
-                   md:px-space-6 md:py-space-4"
+            class="nav"
             aria-label="Main navigation"
         >
 
@@ -73,39 +80,57 @@
             <!-- NAVIGATION LINKS -->
 
             <div
-                class="flex w-full flex-wrap items-center
-                       gap-x-space-6 gap-y-space-3
-                       md:w-auto md:gap-space-12"
+                class="nav-link"
             >
-
-                <a href="index.html" class="link md:text-h3">
-                    Features
+                <a href="Index.html" class="link">
+                    Home
                 </a>
 
-                <a href="Research.html" class="link md:text-h3">
+                <a href="Research.html" class="link link-active">
                     Research
                 </a>
 
-                <a href="Design.html" class="link md:text-h3">
+                <a href="design.html" class="link">
                     Design
                 </a>
 
-                <a href="index.html" class="link md:text-h3">
+                <a href="index.html" class="link">
                     Help
                 </a>
 
                 <button
                     type="button"
-                    data-theme-toggle
-                    aria-pressed="false"
                     class="btn"
-                >
-                    Dark mode
+                    id="skip-to-toggle"
+                    aria-expanded="false"
+                    aria-controls="secondary-nav"
+                    >
+                    Skip to
+                    <span id="skip-arrow" aria-hidden="true">↓</span>
                 </button>
 
             </div>
 
         </nav>
+        <!-- SECONDARY NAV  -->
+         <nav class="nav-secondary hidden" id="secondary-nav" aria-label="Jump to research section">
+            <span class="text-h3 font-bold text-text-light">
+                Jump to:
+            </span>
+            <a href="#affinity-map" class="link">Affinity map</a>
+            <a href="#persona" class="link">Persona</a>
+            <a href="#journey-map" class="link">Journey map</a>
+            <a href="#7-principles" class="link">7 principles</a>
+            <a href="#lens-card" class="link">Lens card</a>
+            <a href="#app-research" class="link">App research</a>
+            <a href="#colour-variables" class="link">Colour variables</a>
+            <a href="#typography" class="link">Typography</a>
+            <a href="#spacing" class="link">Spacing</a>
+            <a href="#app-layout" class="link">App layout</a>
+            <a href="#web-layout" class="link">web layout</a>
+            <a href="#web-content" class="link">web content</a>
+            
+         </nav>
 
     </header>
 
@@ -122,53 +147,396 @@
                 class="w-full h-auto object-cover">
                 <p class="text-text-dark text-p3 md:text-h3 prose">
                     Keepsake is a family connection app designed to help older adults and people who are less confident with technology stay connected with their loved ones, no matter the distance. 
-                    Through a simple, welcoming design with clear navigation and easy-to-use features, Keepsake aims to help users share memories, keep up with family updates and feel closer to the people who matter most.
-                    My project focuses on designing an accessible interface that supports independence while reducing the stress that can come with using unfamiliar technology
+                    Through a simple, welcoming design with clear navigation and easy-to-use features, users can share memories, view family updates and message the people who matter most.
+                    My project focuses on designing an accessible interface that supports independence while reducing uncertainty to make staying connected feel effortless.
                 </p>
-                <h2 class="text-h3 font-bold md:text-h2">Research</h2>
+                <a href="https://www.figma.com/board/q7u3f8tvVMaTASFtH6lp3C/Ux-Ixd-Ca?node-id=0-1&p=f&t=89SOizrgMxWJNpks-0" class="btn">Go to Figjam Board</a>
+
+                <!-- RESEARCH -->
+                 <section class="research-section">
+                <h3 class="text-h3 font-bold md:text-h2">Research</h3>
                 <p class="text-p3 md:text-h3 prose">
+
                 My research focused on understanding the challenges older adults and digital immigrants can experience when using digital products. I explored accessibility guidance, user experience research and inclusive design principles to understand how interfaces can be made easier to navigate.
                 I deep dived into leading competitors such as Facebook and Whatsapp and picked out design tips backed by evidence from resources such as medium.com and Nielsen Norman Group.
                 The research also highlighted that accessibility is not simply about increasing font sizes. Users need to understand where they are, what they can do and what will happen when they interact with an element. This influenced my approach to navigation, button design, page structure and the overall tone of the app.
                 </p>
+                <!-- RESEARCH BOARD -->
+                <div class="figjam-board w-full">
 
-            <h2 class="text-h3 font-bold md:text-h2">Affinity board</h2>
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/research_board.png"
+                        data-board-name="Research board"
+                        aria-expanded="false">
+
+                        Explore Research Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+                <!-- AFFINITY BOARD -->
+                 <section class="research-section">
+            <h4 class="text-h4 font-bold md:text-h3" id="affinity-map">Affinity Mapping</h4>
             <p class="text-text-dark text-p3 md:text-h3 prose">
                I used affinity mapping to organise the research findings into related themes. This helped me move from individual observations to a clearer understanding of the problems that the design needed to address.
-               The affinity map helped identify recurring patterns and provided a foundation for the design decisions that followed.
+               By grouping my observations the affinity map helped identify recurring patterns and provided a foundation for the design decisions that I would implement in my project.
 
-           <h2 class="text-h3 font-bold md:text-h2">My Persona</h2>
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/affinity_map_board.png"
+                        data-board-name="Affinity map board"
+                        aria-expanded="false">
+
+                        Explore affinity Map Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+                
+               <!-- PERSONA -->
+                <section class="research-section">
+           <h2 class="text-h3 font-bold md:text-h2" id="persona">My Persona</h2>
+           
+
             <p class="text-text-dark text-p3 md:text-h3 prose">
-              Jean represents the type of user I wanted Keepsake to support: someone who wants to use technology independently but benefits from a design that is clear, accessible and reassuring.
-              Although Jean can use some digital devices, she does not always feel confident navigating unfamiliar applications. Small text, unclear buttons and complicated menus can make her hesitant to explore new features. When she becomes unsure, she may ask a family member for help.
+              I created my persona Jean to represent the type of user I wanted Keepsake to support - someone who wants to use technology independently but benefits from a design that is clear, accessible and reassuring.
+              Although Jean can use some digital devices, she does not always feel confident navigating unfamiliar applications. Small text, unclear buttons and complicated menus can make her hesitant to explore new features. 
+              When she becomes unsure, she may ask a family member for help. I used my persona as a reference throughout my design to help make decisions based on my users needs.
             </p>
 
+                <div class="figjam-board w-full">
 
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/persona_board.png"
+                        data-board-name="Persona board"
+                        aria-expanded="false">
 
-           <h2 class="text-h3 font-bold md:text-h2">Journey Mapping</h2>
+                        Explore Persona Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+            <!-- JOURNEY MAPPING -->
+             <section class="research-section">
+           <h2 class="text-h3 font-bold md:text-h2" id="journey-map">Journey Mapping</h2>
             <p class="text-text-dark text-p3 md:text-h3 prose">
-              The journey map helped me understand the experience from Jean's perspective, the flow follows opening an app and navigating to a button.
-              I considered how she might feel at each stage, where she could encounter difficulties and how the design could support her. This helped me identify opportunities to reduce uncertainty and make the experience more straightforward.
+              Journey mapping helped me understand the experience of using my app from Jean's perspective, I considered how she might feel when opening my app and navigating its features to complete a task.
+              By identifying where she could encounter difficulties, I was able to recognise opportunities to reduce uncertainty and make the experience more straightforward.
             </p>
 
-            <h2 class="text-h3 font-bold md:text-h2">7 principles of universal design</h2>
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Journey_map_board.png"
+                        data-board-name="Journey map board"
+                        aria-expanded="false">
+
+                        Explore Journey Map Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+            <!-- PRINCIPLES OF DESIGN -->
+             <section class="research-section">
+            <h2 class="text-h3 font-bold md:text-h2" id="7-principles">7 Principles of Universal Design</h2>
             <p class="text-text-dark text-p3 md:text-h3 prose">
               Testing my problem statements against the 7 principles of universal design helped me consider how to create an interface that is accessible, inclusive and easy to use for people with different abilities and levels of digital experience.
+              It helped me look beyond visual accessibility and consider how the overal experience of my app could support people with varying confidence.
             </p>
 
-            
-            <h2 class="text-h3 font-bold md:text-h2">Lens Card</h2>
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/7_principles_board.png"
+                        data-board-name="7 principles board"
+                        aria-expanded="false">
+
+                        Explore 7 principles of Design Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+            <!-- LENS CARD -->
+             <section class="research-section">
+            <h2 class="text-h3 font-bold md:text-h2" id="lens-card">Lens Card</h2>
             <p class="text-text-dark text-p3 md:text-h3 prose">
-             The lens card helped me evaluate possible design directions through the needs of my user and the principles of inclusive design.
-             This approach helped me stay unbiased and not make design decisions on presumption of my user but on researched facts.
-
+             The lens card helped me evaluate possible design directions through the needs of my user and the principles of inclusive design. 
+             I used it to keep my design decisions deliberate and to not stray away from my users needs.
+             This approach helped me stay unbiased and not make design decisions on assumptions of my user but on researched facts.
             </p>
+                <div class="figjam-board w-full">
 
-            
-            <h2 class="text-h3 font-bold md:text-h2">Social App Research</h2>
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/lens_card_board.png"
+                        data-board-name="Lens card board"
+                        aria-expanded="false">
+
+                        Explore Lens Card Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+             <!-- SOCIAL APP RESEARCH -->
+              <section class="research-section">
+            <h2 class="text-h3 font-bold md:text-h2" id="app-research">App Research</h2>
+             <p class="text-text-dark text-p3 md:text-h3 prose">
+                I explored existing social apps, specifically Whatsapp, to understand how older people currently communicate and share information with family and friends. 
+                I looked at their design principles and what works for them and areas where it lets down my user group and potential solutions to these faults. This research helped me focus on an experience that priorities my user using existing information.
+             </p>
+
+             <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/app_research_board.png"
+                    data-board-name="App research board"
+                    aria-expanded="false">
+                    
+                    Explore App Research Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
 
             </div>
+            </section>
 
+             
+             <!-- COLOUR VARIABLES -->
+              <section class="research-section">
+              <h2 class="text-h3 font-bold md:text-h2" id="colour-variables">Colour Variables</h2>
+               <p class="text-text-dark text-p3 md:text-h3 prose">
+                I began developing a colour variable set by looking at colour themes on Pinterest and other social media apps. I wanted my website and app to be easy to read and decipher text and buttons so I wanted a high contrast colour scheme.
+                 I explored warm and cool toned pallets and decide on a light cream for backgrounds and light text, deep teal for navigation and primary card backgrounds, warm yellow and orange for buttons and links.
+               </p>
+
+               <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/Colour_variable_board.png"
+                    data-board-name="Colour variables board"
+                    aria-expanded="false">
+                    
+                    Explore Colour Variables Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+            </section>
+
+              <!-- TYPOGRAPHY -->
+               <section class="research-section">
+              <h2 class="text-h3 font-bold md:text-h2" id="typography">Typography</h2>
+               <p class="text-text-dark text-p3 md:text-h3 prose">
+                I researched typography that would be accessibile to my user group, I wanted a font type that had a vast variety of weights to differentiate my text sizes for my visually impaired users,
+                I began by researching Sintony, Nunito, Poppins, each font was promising in their clean and easy to read design but one stood out to me particuliarily - Atkinson Hyperlegible New. This font was awarded Fast Companys Innovation by Design award for graphic design in 2019.
+                Its special design principles make each character unique and seemed like the perfect fit for my app whos user group statistically has higher rates of low vision.
+               </p>
+               <h2 class="text-h3 font-bold md:text-h2" id="spacing">Spacing</h2>
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                I wanted my spacing to allow for a lot of negative space between sections so my user could differentiate content groups and to not overwhelm my user with busy sections.
+                I chose a spacing scale that reflected my users need for large touch areas and space between text to heigten readability.
+                
+               </p>
+              
+            <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/Typography_board.png"
+                    data-board-name="Typography board"
+                    aria-expanded="false">
+                    
+                    Explore Typography & Spacing Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+            </section>
+
+              <!-- APP LAYOUT RESEARCH -->
+               <section class="research-section">
+               <h2 class="text-h3 font-bold md:text-h2" id="app-layout">App layout Research</h2>
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                    I researched app layouts to understand how to organise my content and navigation in a way that is familiar and easy to understand. I explored different mobile layouts, and used my previous research on my user group to decipher pros and cons of each layout. 
+                    I collected design decisions that assisted my user backed up by my research. This helped me develop an interface that priorities the most useful features, cards, navigation and font weights and sizes. 
+                </p>
+
+              <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/mobile_app_board.png"
+                    data-board-name="App layout board"
+                    aria-expanded="false">
+                    
+                    Explore App Layout Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+            </section>
+
+               <!-- WEBSITE LAYOUT RESEARCH -->
+                <section class="research-section">
+                <h2 class="text-h3 font-bold md:text-h2" id="web-layout">Website Layout Research</h2>
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                    I researched website layouts to understand how to organise my website to convey a warm and welcoming atmosphere for users who want to learn more about my app.
+                    I wanted to make it easy to navigate and scan for informaton. I looked at the pros and cons informed by my research and modelled my sites cards and sections off the layouts that fit my proposed design.
+                </p>
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Web_research_board.png"
+                        data-board-name="Website layout board"
+                        aria-expanded="false">
+                        
+                        Explore Website Layout Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                </section>
+
+                  <!-- CONTENT RESEARCH -->
+                   <section class="research-section">
+               <h2 class="text-h3 font-bold md:text-h2" id="web-content">Web Content Research</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">I began researching what content I wanted to put on my website, I began by checking my chosen colour variables against the Wcag (Web content accessibilty guidelines) contrast checker to make sure it passed the international standard for making applications usable for people with disabilities.
+                    It ensured my content was perceivable and understandable for my low visibility users.
+                    Then I looked at what images I wanted to use for my hero and content sections, I chose imagery that were warm and inviting and displayed happy families, especially including elderly people, connection and empathy. 
+                    I looked into the different types of design styles and chose modern minimalism as it best suited the type of content I wanted to display, it reduces cognitive overload, improves readability and navigation by having fewer distractions, clear layouts and generous spacing.
+                    Finally I looked at logo ideas and brainstormed names and decided on drawing a minimal locket logo using my yellow colour variable and naming my application Keepsake </p>
+
+              <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/Web_content_board.png"
+                    data-board-name="Web content board"
+                    aria-expanded="false">
+                    
+                    Explore Web Content Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+            </section>
+
+        </div>
         </section>
 
 
@@ -210,12 +578,12 @@
                     About us
                 </h3>
 
-                <a href="process.html" class="link">
-                    Process
+                <a href="research.html" class="link">
+                   Research
                 </a>
 
-                <a href="features.html" class="link">
-                    Features
+                <a href="Design.html" class="link">
+                    Design
                 </a>
 
                 <a href="blog.html" class="link">
@@ -289,6 +657,8 @@
     <!-- THEME SCRIPT -->
 
     <script src="assets/theme.js" defer></script>
+    <script src="assets/board.js" defer></script>
+    <script src="assets/nav-dropdown.js" defer></script>
 
 </body>
 

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <link rel="icon" type="image/png" href="assets/images/home-heart.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keepsake</title>
+
+    <!-- Set the theme before the page is painted -->
+    <script>
+        try {
+            const saved = localStorage.getItem("theme");
+
+            document.documentElement.dataset.theme =
+                saved === "dark" ? "dark" : "light";
+        } catch (e) {
+            document.documentElement.dataset.theme = "light";
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Tailwind CSS -->
+    <link href="assets/app.css" rel="stylesheet">
+
+    <!-- Openseadragon js library css -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.css">
+
+    <!-- OpenSeadragon JavaScript -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js"
+        defer
+    ></script>
+
+</head>
+
+<body class="bg-background-light font-display text-text-dark">
+
+    <!-- HEADER -->
+
+    <header class="sticky top-0 z-50 w-full bg-primary-teal">
+
+        <nav
+            class="nav"
+            aria-label="Main navigation"
+        >
+
+            <!-- LOGO -->
+
+            <a href="index.html" class="nav-logo md:text-h1">
+
+                <img
+                    src="assets/images/Keepsake_logo.png"
+                    alt=""
+                    aria-hidden="true"
+                    class="h-18 w-16 shrink-0 object-contain
+                           md:h-22 md:w-20"
+                >
+
+                Keepsake
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <div
+                class="nav-link"
+            >
+                <a href="Index.html" class="link">
+                    Home
+                </a>
+
+                <a href="Research.html" class="link">
+                    Research
+                </a>
+
+                <a href="design.html" class="link  link-active">
+                    Design
+                </a>
+
+                <a href="index.html" class="link">
+                    Help
+                </a>
+
+                <button
+                    type="button"
+                    data-theme-toggle
+                    aria-pressed="false"
+                    class="btn"
+                >
+                    Dark mode
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+     <!-- OVERVIEW -->
+    <section class="flex w-full flex-col gap-space-32">
+        <div class="flex w-full flex-col items-center gap-space-10 px-space-8 py-space-12 md:px-space-32 md:py-space-16">
+            <img 
+                src="assets/images/keepsake_overview_img.png" 
+                alt="Research image" 
+                class="w-full h-auto object-cover">
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                    Keepsake is a family connection app designed to help older adults and people who are less confident with technology stay connected with their loved ones, no matter the distance. 
+                    Through a simple, welcoming design with clear navigation and easy-to-use features, users can share memories, view family updates and message the people who matter most.
+                    My project focuses on designing an accessible interface that supports independence while reducing uncertainty to make staying connected feel effortless.
+                </p>
+                <a href="https://www.figma.com/board/q7u3f8tvVMaTASFtH6lp3C/Ux-Ixd-Ca?node-id=0-1&p=f&t=89SOizrgMxWJNpks-0" class="btn">Go to Figjam Board</a>
+
+                 <!-- Design -->
+                <h3 class="text-h3 font-bold md:text-h2">Design</h3>
+                <p class="text-p3 md:text-h3 prose">
+                    Throughout my design process, I focused on creating a consistent, accessible and welcoming experience across my website and ap. I used my research findings, persona and journey map to guide my decisions to ensure my interfaces would be easy to understand and navigate for oldere adults and people less confident with technology.
+                    I developed a warm colour pallette, clear readable typograahpy, consistent components and generous spacing to reduce visual clutter. I considered the needs of different users by incorporating accessibility features, such as alternative app layouts and clear visible navigation with back buttons so a user never feels lost. 
+                    My buttons stay consistent reducing the learning required to understand interactions, my action elements are text first icon second to make clickable elements easy to understnd without needing to interpret unfamiliar symbols. I added immediate feedback to reassure users on interactions, current page indication in the nav bar and most importantly considered mobile ergonomics in every screen of my app.
+                </p>
+               
+            <!-- PROTOTYPING -->
+             <h2 class="text-h3 font-bold md:text-h2">Crazy 8s</h2>
+             <p class="text-text-dark text-p3 md:text-h3 prose">
+                I used the Crazy 8s method to quickly generate a range of possible solutiions for my apps key features.
+                 Sketching multiple ideas encouraged me to explore different approaches to navigation, content and interaction design without spending too much time on a single concept.
+                 I then chose the most promising idea 8 to continue with in my paper prototype.
+             </p>
+             <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/Crazy8s_board.png"
+                    data-board-name="Crazy 8s board"
+                    aria-expanded="false">
+                    
+                    Explore Crazy 8s Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+
+            <h2 class="text-h3 font-bold md:text-h2">Paper Prototyping</h2>
+             <p class="text-text-dark text-p3 md:text-h3 prose">
+                Paper prototyping allowed me to explore the structure and functionality of my app before moving on to more complex design. I sketched the key screens for one flow of my proposed app, a user sending a message.
+                I considered how my user would move between different features. This helped me identify potential layout issues early on and focus on clear actions, navigation and familiar patterns.
+             </p>
+
+             <div class="figjam-board w-full">
+
+                <button
+                    type="button"
+                    class="btn board-toggle"
+                    data-open-board
+                    data-image="assets/images/Paper_prototype_board.png"
+                    data-board-name="Papeer prototyping board"
+                    aria-expanded="false">
+                    
+                    Explore Paper Prototype Board
+                </button>
+                
+                <div
+                    class="figjam-viewer hidden mt-space-4
+                        w-full overflow-hidden rounded-lg"
+                    data-board-viewer
+                    role="region"
+                    aria-label="Research board viewer"></div>
+
+            </div>
+
+             
+
+                 <!-- LOW FIDELITY MOCKUPS -->
+                 <h2 class="text-h3 font-bold md:text-h2">Low Fidelity Mockups</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                    I created low fidelity mockups of my website and app to establish a basic structire of the Keepsake interface. At this stage I focused on the placement of content using previous layouts I researched, I took components from these layouts and changed elements of them to make it my own desig and using my own colour variables.
+                    At this point I was only blocking out content sections rather than refining the design to see what worked and what didn't. 
+                 </p>
+
+                <!-- LOW-MID BOARD -->
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Low_fidelity_board.png"
+                        data-board-name="Low fidelity board"
+                        aria-expanded="false">
+                        
+                        Explore Low Fidelity Mockups Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+                <!-- MID FIDELITY MOCKUPS -->
+                 <h2 class="text-h3 font-bold md:text-h2">Mid Fidelity Mockups</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                    Creating mid fidelity mockups allowed me to further develop my initial layout into a more detailed design, I began by creating my first drafts of button and card components using my typography, spacing and colour variables. I wanted my buttons and cards to have a consistent rounded edge and for my buttons to keep the familiar yellow background throughout the site. I decided to change my original light blue background and deeper blue card and navigation to a cream background and deep teal card which became my final colour scheme, this made my website seem less clinical and busy and more warm and welcoming. 
+                   I began implementing my grid layout to properly space my content making it more consistent. This stage helped me refine the relationship between my elements for the next phase of my design, it let me visualise the pros and cons of my design to develope it further in my high fidelity mockup.
+                 </p>
+
+                <!-- MID BOARD -->
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Mid_fidelity_board.png"
+                        data-board-name="Mid fidelity board"
+                        aria-expanded="false">
+                        
+                        Explore Mid Fidelity Mockups Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+                  <!-- HIGH FIDELITY WEB -->
+                 <h2 class="text-h3 font-bold md:text-h2">High Fidelity Website</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                    My high fidelity website design brought together my visual and functional elements using my design variables with real content, fonts, colour variables and spacing. 
+                    I focused on refining my clear navigation, readable content and prominent cta buttons, while ensuring my layout was mobile first and scalable to different screen sizes. This meant changing the layout from mobile to web which provided some challenges that I solved by changing some rowed cards to collumned.
+
+                 </p>
+
+                 <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/High_fidelity_web_board.png"
+                        data-board-name="High fidelity web board"
+                        aria-expanded="false">
+                        
+                        Explore High fidelity Website Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+                <!-- HIGH FIDELITY APP -->
+                 <h2 class="text-h3 font-bold md:text-h2">High Fidelity App</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                    When designing my app I applied the same colour palette,typography and design princples to convey a similar warm and welcoming atmosphere to my app.
+                     I created many layouts of each page that is used during my flow and decided to implement these into a layout changing setting in the apps accessibility settings. 
+                     This allows a user to chose what layout fits their needs, some users may want the search bar to be closer to their thumbs reach at the bottom of the screen while some may want it to be out of their way so its not accidentally clicked while scrolling.
+                     I focused on touch targets and adapting the scren for accessible interactions such as the back button and bottom navigation bars icons. 
+                 </p>
+
+                 <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/High_fidelity_app_board.png"
+                        data-board-name="High fidelity app board"
+                        aria-expanded="false">
+                        
+                        Explore High Fidelity App Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+                <!-- FINALISING WEB -->
+                <h2 class="text-h3 font-bold md:text-h2">Final Website Design</h2>
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                    The final Keepsake website design brings together my research, prototyping, design and accessibility decisions into a cohesive digital experience, I finished refining my layout, spacing and colour contrast to create a clear visual hierarchy and consistent navigation.
+                    The website introduces the purpose of Keepsake while allowing users to explore its features.
+                     My process page was added to explore the research and design process (not designed for my user group).
+                </p>
+
+                 <!-- FINAL WEB BOARD -->
+
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Final_web_board.png"
+                        data-board-name="Final website board"
+                        aria-expanded="false">
+                        
+                        Explore Final Website Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+                 <!-- FINALISING WEB -->
+                <h2 class="text-h3 font-bold md:text-h2">Final App Design</h2>
+                <p class="text-text-dark text-p3 md:text-h3 prose">
+                    My final app design reflects my goal of making technology feel more approachable for older adults and people less confident with digital products. I combined a warm visual identity with clear navigation, readable typography and straightforward interaction to support my users needs. 
+                    I implemented the accessibilty settings page to allow users with varying accessibilty needs to personalise the app to suit them. The app provides an intuitive and consistent approach to a social messaging app that allows my user to keep in contact with their loved ones without the confusion or frustration that comes with being a digital immigrant.
+                </p>
+
+                 <!-- FINAL WEB AND APP BOARD -->
+
+                <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/Final_app_board.png"
+                        data-board-name="Final app board"
+                        aria-expanded="false">
+                        
+                        Explore Final App Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+
+    <footer
+        class="flex w-full flex-col items-center
+               gap-space-10 bg-primary-teal
+               px-space-6 py-space-12
+               md:grid md:grid-cols-3 md:items-start
+               md:gap-x-space-10 md:gap-y-space-8
+               md:px-space-32 md:py-space-16"
+    >
+
+        <!-- FOOTER TITLE -->
+
+        <h2
+            class="text-h2 font-bold text-text-light
+                   md:col-span-3 md:row-start-1
+                   md:text-center md:text-h1"
+        >
+            Keepsake
+        </h2>
+
+        <!-- FOOTER LINKS -->
+
+        <div class="grid w-full grid-cols-2 gap-space-6 md:contents">
+
+            <!-- ABOUT LINKS -->
+
+            <div
+                class="flex flex-col items-start gap-space-4
+                       md:col-start-1 md:row-start-2 md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    About us
+                </h3>
+
+                <a href="research.html" class="link">
+                   Research
+                </a>
+
+                <a href="Design.html" class="link">
+                    Design
+                </a>
+
+                <a href="blog.html" class="link">
+                    Blog
+                </a>
+
+            </div>
+
+            <!-- SUPPORT LINKS -->
+
+            <div
+                class="flex flex-col items-end gap-space-4
+                       text-right
+                       md:col-start-3 md:row-start-2
+                       md:gap-space-6"
+            >
+
+                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                    Support
+                </h3>
+
+                <a href="accessibilty.html" class="link">
+                    Accessibility
+                </a>
+
+                <a href="privacy.html" class="link">
+                    Privacy
+                </a>
+
+                <a href="help.html" class="link">
+                    Help
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BRAND -->
+
+        <div
+            class="flex w-full flex-col items-center
+                   gap-space-6
+                   md:col-start-2 md:row-start-2
+                   md:justify-start md:gap-space-16"
+        >
+
+            <img
+                src="assets/images/Keepsake_logo.png"
+                alt="Keepsake logo"
+                class="h-auto w-space-20 object-contain
+                       md:w-space-32"
+            >
+
+            <a href="get-started.html" class="btn w-full">
+                Sign up
+            </a>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+
+        <p
+            class="text-center text-p3 text-text-light
+                   md:col-span-3 md:row-start-3"
+        >
+            © 2025 Keepsake. All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- THEME SCRIPT -->
+
+    <script src="assets/theme.js" defer></script>
+    <script src="assets/board.js" defer></script>
+
+</body>
+
+</html>
