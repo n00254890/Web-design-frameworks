@@ -90,7 +90,7 @@
                     Research
                 </a>
 
-                <a href="design.html" class="link  link-active">
+                <a href="design.html" class="link link-active">
                     Design
                 </a>
 
@@ -100,16 +100,35 @@
 
                 <button
                     type="button"
-                    data-theme-toggle
-                    aria-pressed="false"
-                    class="btn"
-                >
-                    Dark mode
+                    class="btn gap-x-space-4"
+                    id="skip-to-toggle"
+                    aria-expanded="false"
+                    aria-controls="secondary-nav"
+                    >
+                    Skip to
+                    <span id="skip-arrow" aria-hidden="true">🡇</span>
                 </button>
 
             </div>
 
         </nav>
+        <!-- SECONDARY NAV  -->
+         <nav class="nav-secondary hidden" id="secondary-nav" aria-label="Jump to research section">
+            <span class="text-h2 font-bold text-text-light">
+                Jump to:
+            </span>
+            <div class="nav-secondary-links">
+                <a href="#crazy-8s" class="link">Crazy 8s</a>
+                <a href="#paper-prototype" class="link">Paper prototype</a>
+                <a href="#low-fidelity" class="link">low fidelity</a>
+                <a href="#mid-fidelity" class="link">Mid fidelity</a>
+                <a href="#hi-fi-web" class="link">Hi-fi web</a>
+                <a href="#hi-fi-app" class="link">Hi-fi app</a>
+                <a href="#final-web-design" class="link">Final webite</a>
+                <a href="#final-app-design" class="link">Final app</a>
+            </div>
+
+         </nav>
 
     </header>
 
@@ -132,15 +151,18 @@
                 <a href="https://www.figma.com/board/q7u3f8tvVMaTASFtH6lp3C/Ux-Ixd-Ca?node-id=0-1&p=f&t=89SOizrgMxWJNpks-0" class="btn">Go to Figjam Board</a>
 
                  <!-- Design -->
+                   <section class="research-section">
                 <h3 class="text-h3 font-bold md:text-h2">Design</h3>
                 <p class="text-p3 md:text-h3 prose">
                     Throughout my design process, I focused on creating a consistent, accessible and welcoming experience across my website and ap. I used my research findings, persona and journey map to guide my decisions to ensure my interfaces would be easy to understand and navigate for oldere adults and people less confident with technology.
                     I developed a warm colour pallette, clear readable typograahpy, consistent components and generous spacing to reduce visual clutter. I considered the needs of different users by incorporating accessibility features, such as alternative app layouts and clear visible navigation with back buttons so a user never feels lost. 
                     My buttons stay consistent reducing the learning required to understand interactions, my action elements are text first icon second to make clickable elements easy to understnd without needing to interpret unfamiliar symbols. I added immediate feedback to reassure users on interactions, current page indication in the nav bar and most importantly considered mobile ergonomics in every screen of my app.
                 </p>
+                </section>
                
-            <!-- PROTOTYPING -->
-             <h2 class="text-h3 font-bold md:text-h2">Crazy 8s</h2>
+            <!-- CRAZY 8S -->
+              <section class="research-section">
+             <h2 class="text-h3 font-bold md:text-h2" id="crazy-8s">Crazy 8s</h2>
              <p class="text-text-dark text-p3 md:text-h3 prose">
                 I used the Crazy 8s method to quickly generate a range of possible solutiions for my apps key features.
                  Sketching multiple ideas encouraged me to explore different approaches to navigation, content and interaction design without spending too much time on a single concept.
@@ -167,8 +189,11 @@
                     aria-label="Research board viewer"></div>
 
             </div>
+            </section>
 
-            <h2 class="text-h3 font-bold md:text-h2">Paper Prototyping</h2>
+            <!-- PAPER PROTOTYPE -->
+             <section class="research-section">
+            <h2 class="text-h3 font-bold md:text-h2" id="paper-prototype">Paper Prototype</h2>
              <p class="text-text-dark text-p3 md:text-h3 prose">
                 Paper prototyping allowed me to explore the structure and functionality of my app before moving on to more complex design. I sketched the key screens for one flow of my proposed app, a user sending a message.
                 I considered how my user would move between different features. This helped me identify potential layout issues early on and focus on clear actions, navigation and familiar patterns.
@@ -195,11 +220,11 @@
                     aria-label="Research board viewer"></div>
 
             </div>
-
-             
+            </section>
 
                  <!-- LOW FIDELITY MOCKUPS -->
-                 <h2 class="text-h3 font-bold md:text-h2">Low Fidelity Mockups</h2>
+                   <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="low-fidelity">Low Fidelity Mockups</h2>
                  <p class="text-text-dark text-p3 md:text-h3 prose">
                     I created low fidelity mockups of my website and app to establish a basic structire of the Keepsake interface. At this stage I focused on the placement of content using previous layouts I researched, I took components from these layouts and changed elements of them to make it my own desig and using my own colour variables.
                     At this point I was only blocking out content sections rather than refining the design to see what worked and what didn't. 
@@ -227,9 +252,11 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
 
                 <!-- MID FIDELITY MOCKUPS -->
-                 <h2 class="text-h3 font-bold md:text-h2">Mid Fidelity Mockups</h2>
+                  <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="mid-fidelity">Mid Fidelity Mockups</h2>
                  <p class="text-text-dark text-p3 md:text-h3 prose">
                     Creating mid fidelity mockups allowed me to further develop my initial layout into a more detailed design, I began by creating my first drafts of button and card components using my typography, spacing and colour variables. I wanted my buttons and cards to have a consistent rounded edge and for my buttons to keep the familiar yellow background throughout the site. I decided to change my original light blue background and deeper blue card and navigation to a cream background and deep teal card which became my final colour scheme, this made my website seem less clinical and busy and more warm and welcoming. 
                    I began implementing my grid layout to properly space my content making it more consistent. This stage helped me refine the relationship between my elements for the next phase of my design, it let me visualise the pros and cons of my design to develope it further in my high fidelity mockup.
@@ -257,9 +284,11 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
 
                   <!-- HIGH FIDELITY WEB -->
-                 <h2 class="text-h3 font-bold md:text-h2">High Fidelity Website</h2>
+                    <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="hi-fi-web">High Fidelity Website</h2>
                  <p class="text-text-dark text-p3 md:text-h3 prose">
                     My high fidelity website design brought together my visual and functional elements using my design variables with real content, fonts, colour variables and spacing. 
                     I focused on refining my clear navigation, readable content and prominent cta buttons, while ensuring my layout was mobile first and scalable to different screen sizes. This meant changing the layout from mobile to web which provided some challenges that I solved by changing some rowed cards to collumned.
@@ -287,9 +316,11 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
 
                 <!-- HIGH FIDELITY APP -->
-                 <h2 class="text-h3 font-bold md:text-h2">High Fidelity App</h2>
+                  <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="hi-fi-app">High Fidelity App</h2>
                  <p class="text-text-dark text-p3 md:text-h3 prose">
                     When designing my app I applied the same colour palette,typography and design princples to convey a similar warm and welcoming atmosphere to my app.
                      I created many layouts of each page that is used during my flow and decided to implement these into a layout changing setting in the apps accessibility settings. 
@@ -318,16 +349,16 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
 
-                <!-- FINALISING WEB -->
-                <h2 class="text-h3 font-bold md:text-h2">Final Website Design</h2>
+                <!-- FINAL WEB -->
+                  <section class="research-section">
+                <h2 class="text-h3 font-bold md:text-h2" id="final-web-design">Final Website Design</h2>
                 <p class="text-text-dark text-p3 md:text-h3 prose">
                     The final Keepsake website design brings together my research, prototyping, design and accessibility decisions into a cohesive digital experience, I finished refining my layout, spacing and colour contrast to create a clear visual hierarchy and consistent navigation.
                     The website introduces the purpose of Keepsake while allowing users to explore its features.
                      My process page was added to explore the research and design process (not designed for my user group).
                 </p>
-
-                 <!-- FINAL WEB BOARD -->
 
                 <div class="figjam-board w-full">
 
@@ -350,15 +381,15 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
 
-                 <!-- FINALISING WEB -->
-                <h2 class="text-h3 font-bold md:text-h2">Final App Design</h2>
+                 <!-- FINAL APP -->
+                   <section class="research-section">
+                <h2 class="text-h3 font-bold md:text-h2" id="final-app-design">Final App Design</h2>
                 <p class="text-text-dark text-p3 md:text-h3 prose">
                     My final app design reflects my goal of making technology feel more approachable for older adults and people less confident with digital products. I combined a warm visual identity with clear navigation, readable typography and straightforward interaction to support my users needs. 
                     I implemented the accessibilty settings page to allow users with varying accessibilty needs to personalise the app to suit them. The app provides an intuitive and consistent approach to a social messaging app that allows my user to keep in contact with their loved ones without the confusion or frustration that comes with being a digital immigrant.
                 </p>
-
-                 <!-- FINAL WEB AND APP BOARD -->
 
                 <div class="figjam-board w-full">
 
@@ -381,6 +412,10 @@
                         aria-label="Research board viewer"></div>
 
                 </div>
+                </section>
+                
+                <h2 class="text-h3 font-bold md:text-h2">See my research</h2>
+                 <a href="Research.html" class="btn">Go to Research Page</a>
 
             </div>
 
@@ -389,7 +424,6 @@
 
     </main>
 
-    <!-- FOOTER -->
     <!-- FOOTER -->
 
     <footer
@@ -506,6 +540,7 @@
 
     <script src="assets/theme.js" defer></script>
     <script src="assets/board.js" defer></script>
+     <script src="assets/nav-dropdown.js" defer></script>
 
 </body>
 
