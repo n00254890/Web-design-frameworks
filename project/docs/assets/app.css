@@ -702,8 +702,14 @@
   .h-space-8 {
     height: var(--spacing-space-8);
   }
+  .min-h-screen {
+    min-height: 100vh;
+  }
   .w-16 {
     width: calc(var(--spacing) * 16);
+  }
+  .w-70 {
+    width: calc(var(--spacing) * 70);
   }
   .w-auto {
     width: auto;
@@ -716,6 +722,9 @@
   }
   .w-space-20 {
     width: var(--spacing-space-20);
+  }
+  .max-w-5xl {
+    max-width: var(--container-5xl);
   }
   .max-w-site {
     max-width: var(--container-site);
@@ -762,6 +771,12 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .gap-space-3 {
     gap: var(--spacing-space-3);
   }
@@ -807,6 +822,9 @@
   .rounded-none {
     border-radius: 0;
   }
+  .rounded-sm {
+    border-radius: var(--radius-sm);
+  }
   .rounded-t-hero {
     border-top-left-radius: var(--radius-hero);
     border-top-right-radius: var(--radius-hero);
@@ -819,6 +837,13 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-gray-200 {
+    border-color: var(--color-gray-200);
+  }
   .bg-background-light {
     background-color: var(--color-background-light);
   }
@@ -828,11 +853,17 @@
   .bg-text-light {
     background-color: var(--color-text-light);
   }
+  .bg-white {
+    background-color: var(--color-white);
+  }
   .object-contain {
     object-fit: contain;
   }
   .object-cover {
     object-fit: cover;
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
   }
   .p-space-4 {
     padding: var(--spacing-space-4);
@@ -869,6 +900,14 @@
   }
   .font-display {
     font-family: var(--font-display);
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
   }
   .text-h1 {
     font-size: var(--text-h1);
@@ -908,6 +947,9 @@
   }
   .text-accent-orange {
     color: var(--color-accent-orange);
+  }
+  .text-gray-500 {
+    color: var(--color-gray-500);
   }
   .text-primary-dark {
     color: var(--color-primary-dark);
@@ -970,12 +1012,6 @@
     }
     .md\:row-start-3 {
       grid-row-start: 3;
-    }
-    .md\:mt-0 {
-      margin-top: 0px;
-    }
-    .md\:mt-3 {
-      margin-top: calc(var(--spacing) * 3);
     }
     .md\:mt-auto {
       margin-top: auto;
