@@ -82,7 +82,7 @@
     --theme-primary-medium: #007EAC;
     --theme-primary-dark: #004C67;
     --theme-primary-darkest: #001922;
-    --theme-primary-teal:  #001922;;
+    --theme-primary-teal:  #001922;
 
 
     --theme-text-medium: #E5E1DD;
@@ -292,5 +292,77 @@
            gap-space-6
            mb-space-16
            md:mb-space-32;
+    }
+
+    /* HELP FORM */
+
+    .form-section-heading {
+        @apply font-display text-h3 font-bold
+               text-text-dark
+               md:text-h2;
+    }
+
+    .form-section-description {
+        @apply mt-space-2 font-display text-p3
+               text-text-dark
+               md:text-h4;
+    }
+
+    .form-label {
+        @apply mb-space-2 block 
+               font-display text-p2 font-medium 
+               text-text-dark
+               md:text-h3 md:font-bold;
+    }
+
+    .form-input {
+        @apply h-[60px] w-full rounded-full
+               border border-primary-teal
+               bg-background-white
+               px-space-4
+               font-display text-p3
+               md:text-p1
+               text-primary-dark
+               placeholder:text-primary-dark
+               focus-visible:outline-2
+               focus-visible:outline-offset-2
+               focus-visible:outline-primary-medium;
+    }
+
+    .topic-button {
+        @apply flex h-full min-w-0 min-h-[90px] 
+               items-center justify-center
+               rounded-button
+               bg-accent-yellow
+               px-space-3 py-space-3
+               text-center whitespace-normal
+               font-display text-h4 font-bold
+               leading-tight
+               md:text-h2
+               md:min-h-[110px]
+               transition-all duration-200
+               hover:bg-accent-orange
+               focus-visible:outline-2
+               focus-visible:outline-offset-4
+               focus-visible:outline-primary-dark;
+    }
+
+    .topic-button[aria-pressed="true"] {
+        @apply border-[3px] border-primary-teal
+               bg-accent-orange;
+    }
+
+    .message-form-input {
+        @apply mt-space-4 min-h-[115px] w-full resize-y
+                rounded-button border border-primary-teal
+                bg-background-white 
+                px-space-4 py-space-3 text-left 
+                font-display text-p3
+                md:text-p1
+                text-primary-dark 
+                placeholder:text-primary-dark 
+                focus-visible:outline-2 
+                focus-visible:outline-offset-2 
+                focus-visible:outline-primary-medium
     }
 }

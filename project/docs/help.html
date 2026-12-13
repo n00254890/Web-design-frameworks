@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Keepsake</title>
+    <title>Keepsake Help</title>
 
     <!-- Set the theme before the page is painted -->
     <script>
@@ -102,8 +102,178 @@
 
     <!-- HELP FORM -->
 
-    <main>
-        
+    <main class="bg-background-light px-0 pb-space-12 md:px-space-6 md:pt-0 md:pb-space-12">
+
+        <section class="mx-auto w-full max-w-[990px] ">
+
+            <!-- HERO -->
+             <div class="relative h-[360px] overflow-hidden md:h-[564px]">
+
+                <img src="assets/images/holding-hands.jpg"
+                     alt="two people holding hands"
+                     class="h-full w-full object-cover"/>
+
+                    <div class="absolute inset-x-0 bottom-0 rounded-t-[64px] bg-primary-teal px-space-5 py-space-5 text-text-light md:rounded-t-[100px] md:px-space-8 md:py-space-8">
+
+                        <h1 class="font-display text-h2 font-bold leading-tight md:text-h1">We're Here To Help!</h1>
+                        
+                        <p class="mt-space-3 max-w-[900px] font-display text-p1 leading-snug md:text-h3">Have a mesage or need a hand? Our team is happy to support you.</p>
+                    </div>
+             </div>
+
+             <!-- FORM -->
+              <form class="rounded-b-[48px] bg-text-light px-space-5 py-space-8 md:rounded-b-[64px] md:px-space-12 md:py-space-10">
+
+                <!-- YOUR DETAILS -->
+                    <section class="grid grid-cols-[44px_1fr] gap-space-4 border-b-[3px] border-primary-teal pb-space-6 md:grid-cols-[56px_1fr] md:gap-space-8">
+                        
+                        <img src="assets/images/user.png"
+                             class="mt-1 h-8 w-8 object-contain md:h-12 md:w-12"/>
+                        <div>
+
+                            <h2 class="form-section-heading">
+                                Your details
+                            </h2>
+
+                            <p class="form-section-description flex items-center gap-space-2">
+                                <img src="assets/images/lock.png"
+                                     class="h-[22px] w-[19px] object-contain"/>
+                                We will only use your detials to respond to your message.
+                            </p>
+
+                        <!-- NAME AND EMAIL -->
+                            <div class="mt-space-8 grid max-w-[650px] gap-space-5">
+                            <label for="name">
+                                <span class="form-label">
+                                    Your name*
+                                </span>
+                                <input id="name"
+                                       name="name"
+                                       type="text"
+                                       placeholder="Enter your full name"
+                                       autocomplete="name"
+                                       required 
+                                       class="form-input"/>
+                            </label>
+
+                            <label for="email">
+                                <span class="form-label">
+                                    Your email*
+                                </span>
+                                <input id="email"
+                                       name="email"
+                                       type="email"
+                                       placeholder="Enter your email address"
+                                       autocomplete="email"
+                                       required 
+                                       class="form-input"/>
+                            </label>
+
+                        </div>
+
+                     </div>
+
+                    </section>
+
+                            <!-- CONTACT -->
+                            <section class="mt-space-8">
+
+                                <div class="grid grid-cols-[44px_1fr] gap-space-4 md:grid-cols-[56px_1fr] md:gap-space-8">
+
+                                    <img src="assets/images/faq.png"
+                                        class="mt-1 w-11 md:w-14 object-contain md:h-12 md:w-12"/>
+                                    
+                                    <!-- CONTACT CONTENT -->
+                                    <div class="min-w-0">
+
+                                        <h2 class="form-section-heading">
+                                            Contact
+                                        </h2>
+
+                                        <p class="form-section-description"> 
+                                            How can we help you?
+                                        </p>
+
+                            <!-- BUTTONS -->
+                                <div class="mt-space-5 grid w-full max-w-[650px] grid-cols-2 auto-rows-fr gap-space-3 md:gap-space-4">
+
+                                    <button
+                                        type="button"
+                                        data-topic="setting up my account"
+                                        aria-pressed="false"
+                                        class="topic-button">
+                                        Setting up my account
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        data-topic="Changing accessibility"
+                                        aria-pressed="false"
+                                        class="topic-button">
+                                        Changing accessibility
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        data-topic=" Forgotten password"
+                                        aria-pressed="false"
+                                        class="topic-button">
+                                        Forgotten password
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        data-topic="Privacy and Security"
+                                        aria-pressed="false"
+                                        class="topic-button">
+                                        Privacy and Security
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        data-topic="Other"
+                                        aria-pressed="false"
+                                        class="topic-button col-span-2 mx-auto w-1/2">
+                                        Other
+                                    </button>
+
+                                </div>
+                            </div>
+                        </div>
+
+                </section>
+
+                 <!-- MESSAGE -->
+                  <section class="mt-space-12">
+                    
+                    <label for="message" class="form-label">
+                        Your message*
+                    </label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell us a little more on how we can help..."
+                        required
+                        class="message-form-input"></textarea>
+
+                     <!-- SEND BUTTON -->
+                        <button
+                            type="submit"
+                            class="btn mt-space-5 md:text-h3">
+
+                            Send Message
+
+                        </button>
+                        <p class="mt-space-2 font-display text-p3 text-primary-dark md:text-p1">
+                            Our team will get back to you within 24 hours.
+                        </p>
+
+                  </section>
+
+              </form>
+
+        </section>
+
     </main>
 
     <!-- FOOTER -->
