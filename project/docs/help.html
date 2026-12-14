@@ -1,4 +1,4 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -113,7 +113,7 @@
                      alt="two people holding hands"
                      class="h-full w-full object-cover"/>
 
-                    <div class="absolute inset-x-0 bottom-0 rounded-t-[64px] bg-primary-teal px-space-5 py-space-5 text-text-light md:rounded-t-[100px] md:px-space-8 md:py-space-8">
+                    <div class="absolute inset-x-0 bottom-0 rounded-t-[64px] bg-primary-teal px-space-5 py-space-5 text-text-light help-form-container md:rounded-t-[100px] md:px-space-8 md:py-space-8">
 
                         <h1 class="font-display text-h2 font-bold leading-tight md:text-h1">We're Here To Help!</h1>
                         
@@ -122,13 +122,14 @@
              </div>
 
              <!-- FORM -->
-              <form class="rounded-b-[48px] bg-text-light px-space-5 py-space-8 md:rounded-b-[64px] md:px-space-12 md:py-space-10">
+              <form class="rounded-b-[48px] bg-text-light px-space-5 py-space-8 md:rounded-b-[64px] help-form-container md:px-space-12 md:py-space-10"
+                    id="support-form" novalidate>
 
                 <!-- YOUR DETAILS -->
                     <section class="grid grid-cols-[44px_1fr] gap-space-4 border-b-[3px] border-primary-teal pb-space-6 md:grid-cols-[56px_1fr] md:gap-space-8">
                         
                         <img src="assets/images/user.png"
-                             class="mt-1 h-8 w-8 object-contain md:h-12 md:w-12"/>
+                             class="help-icon mt-1 h-8 w-8 object-contain md:h-12 md:w-12"/>
                         <div>
 
                             <h2 class="form-section-heading">
@@ -137,7 +138,7 @@
 
                             <p class="form-section-description flex items-center gap-space-2">
                                 <img src="assets/images/lock.png"
-                                     class="h-[22px] w-[19px] object-contain"/>
+                                     class="help-icon h-[22px] w-[19px] object-contain"/>
                                 We will only use your detials to respond to your message.
                             </p>
 
@@ -152,8 +153,16 @@
                                        type="text"
                                        placeholder="Enter your full name"
                                        autocomplete="name"
+                                       aria-describedby="name-error"
                                        required 
                                        class="form-input"/>
+
+                                    <p id="name-error"
+                                        class="hidden mt-space-2 text-p1 text-error"
+                                        aria-live="polite">
+                                        Please enter your full name!
+                                    </p>
+                                    
                             </label>
 
                             <label for="email">
@@ -165,8 +174,16 @@
                                        type="email"
                                        placeholder="Enter your email address"
                                        autocomplete="email"
+                                       aria-describedby="email-error"
                                        required 
                                        class="form-input"/>
+                                    
+                                    <p id="email-error"
+                                        class="hidden mt-space-2 text-p1 text-error"
+                                        aria-live="polite">
+                                        Please enter your email address!
+                                    </p>
+
                             </label>
 
                         </div>
@@ -181,7 +198,7 @@
                                 <div class="grid grid-cols-[44px_1fr] gap-space-4 md:grid-cols-[56px_1fr] md:gap-space-8">
 
                                     <img src="assets/images/faq.png"
-                                        class="mt-1 w-11 md:w-14 object-contain md:h-12 md:w-12"/>
+                                        class="help-icon mt-1 w-11 md:w-14 object-contain md:h-12 md:w-12"/>
                                     
                                     <!-- CONTACT CONTENT -->
                                     <div class="min-w-0">
@@ -192,6 +209,12 @@
 
                                         <p class="form-section-description"> 
                                             How can we help you?
+                                        </p>
+
+                                        <p id="topic-error"
+                                            class="hidden mt-space-2 text-p1 text-error"
+                                            aria-live="polite">
+                                            Please select at least 1 topic
                                         </p>
 
                             <!-- BUTTONS -->
@@ -249,22 +272,29 @@
                     <label for="message" class="form-label">
                         Your message*
                     </label>
+
                     <textarea
                         id="message"
                         name="message"
                         placeholder="Tell us a little more on how we can help..."
+                        aria-describedby="message-error"
                         required
                         class="message-form-input"></textarea>
+
+                        <p id="message-error"
+                            class="hidden mt-space-2 text-p1 text-error"
+                            aria-live="polite">
+                            Please tell us a little more
+                        </p>
 
                      <!-- SEND BUTTON -->
                         <button
                             type="submit"
                             class="btn mt-space-5 md:text-h3">
-
                             Send Message
-
                         </button>
-                        <p class="mt-space-2 font-display text-p3 text-primary-dark md:text-p1">
+
+                        <p class="help-form-text mt-space-2 font-display text-p3 text-primary-dark md:text-p1">
                             Our team will get back to you within 24 hours.
                         </p>
 
@@ -295,6 +325,7 @@
                    md:text-center md:text-h1"
         >
             Keepsake
+
         </h2>
 
         <!-- FOOTER LINKS -->
@@ -403,6 +434,7 @@
     <!-- THEME SCRIPT -->
 
     <script src="assets/theme.js" defer></script>
+    <script src="assets/help.js" defer></script>
 
 </body>
 
