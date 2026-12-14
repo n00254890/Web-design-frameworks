@@ -139,11 +139,23 @@
      <!-- OVERVIEW -->
     <section class="flex w-full flex-col gap-space-32">
         <div class="flex w-full flex-col items-center gap-space-10 px-space-8 py-space-12 md:px-space-32 md:py-space-16">
-             <h3 class="text-h2 font-bold md:text-h1">Design</h3>
-            <img 
-                src="assets/images/keepsake_overview.png" 
-                alt="Research image" 
-                class="w-70% h-auto object-cover">
+
+            <div class="space-y-space-3">
+
+                <h3 class="font-display text-h2 font-bold md:text-h1">
+                    Design
+                </h3>
+
+                <div class="h-1.5 w-200 rounded-full bg-accent-orange"></div>
+                
+            </div>
+
+
+                <video width="640" height="360" controls >
+                 <source src="assets/images/Keepsake_video.mp4" type="video/mp4">
+                     Your browser does not support the video tag.
+                </video>
+
                 <p class="text-text-dark text-p3 md:text-h3 prose">
                     Keepsake is a family connection app designed to help older adults and people who are less confident with technology stay connected with their loved ones, no matter the distance. 
                     Through a simple, welcoming design with clear navigation and easy-to-use features, users can share memories, view family updates and message the people who matter most.
@@ -156,7 +168,7 @@
 
                  <!-- Design -->
                    <section class="research-section">
-                <h3 class="text-h3 font-bold md:text-h2">Design</h3>
+                <h3 class="text-h3 font-bold md:text-h2">Design process</h3>
                 <p class="text-p3 md:text-h3 prose">
                     Throughout my design process, I focused on creating a consistent, accessible and welcoming experience across my website and ap. I used my research findings, persona and journey map to guide my decisions to ensure my interfaces would be easy to understand and navigate for oldere adults and people less confident with technology.
                     I developed a warm colour pallette, clear readable typograahpy, consistent components and generous spacing to reduce visual clutter. I considered the needs of different users by incorporating accessibility features, such as alternative app layouts and clear visible navigation with back buttons so a user never feels lost. 
@@ -362,6 +374,73 @@
                  <span class="br"></span>
                 </section>
 
+                <!--WEB FORM DESIGN -->
+                    <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="hi-fi-web">Form design</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                    I designed my form to make adding information simple and accessibile for older adults. I used clear labels, large input fields and straightforward instructions to make each step easy to understand and follow.
+                    I kept the form uncluttered and limited unnecessary information so my user could focus on completing one task at a time without feeling overwhelmed. These design choices were considered to help reduce confusion, improve readability and encourage older adults to reach out for help independently.
+
+                 </p>
+
+                 <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/form_board.png"
+                        data-board-name="Form board"
+                        aria-expanded="false">
+                        
+                        Explore Form board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                 <span class="br"></span>
+                </section>
+
+                   <!--TESTING -->
+                  <section class="research-section">
+                 <h2 class="text-h3 font-bold md:text-h2" id="hi-fi-app">User Testing</h2>
+                 <p class="text-text-dark text-p3 md:text-h3 prose">
+                   User testing was carried out to evaluate how easily users could navigate the Keepsake app and website and complete important tasks. I focused on three key users flows - sending a family member a message, changing accessibilty settings and sending a help request. 
+                   These tasks helped assess whether my navigation, buttons and instructions were clear and easy to understand and intuitive to my user. Testing highlighted the importance of my design decisions, recognisable icons and clear feedback assisted my tester to know their action was completed. 
+                   
+                 </p>
+
+                 <div class="figjam-board w-full">
+
+                    <button
+                        type="button"
+                        class="btn board-toggle"
+                        data-open-board
+                        data-image="assets/images/test_board.png"
+                        data-board-name="user testing board"
+                        aria-expanded="false">
+                        
+                        User Testing Board
+                    </button>
+                    
+                    <div
+                        class="figjam-viewer hidden mt-space-4
+                            w-full overflow-hidden rounded-lg"
+                        data-board-viewer
+                        role="region"
+                        aria-label="Research board viewer"></div>
+
+                </div>
+                 <span class="br"></span>
+                </section>
+
+
                 <!-- FINAL WEB -->
                   <section class="research-section">
                 <h2 class="text-h3 font-bold md:text-h2" id="final-web-design">Final Website Design</h2>
@@ -425,10 +504,47 @@
 
                 </div>
                  <span class="br"></span>
+
                 </section>
-                
-                <h2 class="text-h3 font-bold md:text-h2">See my research</h2>
-                 <a href="Research.html" class="btn">Go to Research Page</a>
+
+                <!-- go to research section -->
+                    
+                <section class="px-space-4 py-space-12 md:py-space-16">
+
+                <div class="nx-auto max-w-6xl overflow-hidden rounded-4xl bg-primary-teal">
+
+                    <div class="grid items-center gap-space-8 p-space-6 md:grid-cols-2 md:p-space-12">
+
+                        <div class="space-y-space-5">
+
+                            <p class="font-bold tracking-wider text-accent-yellow text-h4 md:text-h3">
+                                Explore the project
+                            </p>
+
+                            <h2 class="font-display text-h2 font-bold text-text-light md:text-h1">
+                                See how it all came together.
+                            </h2>
+
+                            <p class="text-text-light text-p2 md:text-h4">
+                                Explore the research process that influenced my design 
+                            </p>
+
+                            <a href="Research.html" class="btn inline-flex items-center gap-3">
+                                Explore the research
+                            </a>
+
+                        </div>
+
+                        <div class="flex items-center justify-center">
+                            <img src="assets/images/Keepsake_logo.png"
+                                class="w-3/4 max-w-sm object-contain">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
 
             </div>
 
