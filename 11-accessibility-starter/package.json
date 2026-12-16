@@ -1,0 +1,12 @@
+{
+  "name": "11-accessibility-starter",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./styles/app.css -o ./assets/app.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "@tailwindcss/typography": "0.5.16",
+    "tailwindcss": "4.3.3"
+  }
+}

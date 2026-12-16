@@ -43,21 +43,20 @@
 
     <!-- HEADER -->
 
-    <header class="sticky top-0 z-50 w-full bg-primary-teal">
+    <header class="site-header">
 
         <nav aria-label="Main navigation" class="nav"
         >
 
             <!-- LOGO -->
 
-            <a href="index.html" class="nav-logo md:text-h1">
+            <a href="index.html" class="nav-logo">
 
                 <img
                     src="assets/images/Keepsake_logo.png"
                     alt=""
                     aria-hidden="true"
-                    class="h-18 w-16 shrink-0 object-contain
-                           md:h-22 md:w-20"
+                    class="nav-logo-image"
                 >
 
                 Keepsake
@@ -180,34 +179,30 @@
 
                 <!-- FAMILY CARD -->
 
-                <article class="feature-card md:p-space-6">
+                <article class="feature-card">
 
                     <img
                         src="assets/images/home-heart.png"
                         alt=""
                         aria-hidden="true"
-                        class="h-space-8 w-space-8 object-contain"
+                        class="feature-icon"
                     >
 
                     <h2
-                        class="mt-space-2 text-h4 font-bold
-                               text-text-light md:p-space-6 md:text-h2"
+                        class="feature-heading"
                     >
                         Family
                     </h2>
 
                     <h3
-                        class="mb-space-3 mt-space-4
-                               text-p3 text-text-light md:text-h4"
+                        class="feature-description"
                     >
                         Bring your family together in one place
                     </h3>
 
                     <a
                         href="how-it-works.html"
-                        class="btn-secondary mt-auto text-p3
-                               md:mt-space-6 md:px-space-4
-                               md:py-space-3 md:text-h4"
+                        class="btn-secondary feature-button"
                     >
                         Find out more
                     </a>
@@ -216,34 +211,30 @@
 
                 <!-- MEMORIES CARD -->
 
-                <article class="feature-card md:p-space-6">
+                <article class="feature-card">
 
                     <img
                         src="assets/images/cloud.png"
                         alt=""
                         aria-hidden="true"
-                        class="h-space-8 w-space-8 object-contain"
+                        class="feature-icon"
                     >
 
                     <h2
-                        class="mt-space-2 text-h4 font-bold
-                               text-text-light md:p-space-6 md:text-h2"
+                        class="feature-heading"
                     >
                         Memories
                     </h2>
 
                     <h3
-                        class="mb-space-3 mt-space-4
-                               text-p3 text-text-light md:text-h4"
+                        class="feature-description"
                     >
                         Look back on your favourite moments.
                     </h3>
 
                     <a
                         href="how-it-works.html"
-                        class="btn-secondary mt-auto text-p3
-                               md:mt-space-6 md:px-space-4
-                               md:py-space-3 md:text-h4"
+                        class="btn-secondary feature-button"
                     >
                         Find out more
                     </a>
@@ -252,34 +243,30 @@
 
                 <!-- CONNECTION CARD -->
 
-                <article class="feature-card md:p-space-6">
+                <article class="feature-card">
 
                     <img
                         src="assets/images/hand-heart.png"
                         alt=""
                         aria-hidden="true"
-                        class="h-space-8 w-space-8 object-contain"
+                        class="feature-icon"
                     >
 
                     <h2
-                        class="mt-space-2 text-h4 font-bold
-                               text-text-light md:p-space-6 md:text-h2"
+                        class="feature-heading"
                     >
                         Connection
                     </h2>
 
                     <h3
-                        class="mb-space-3 mt-space-4
-                               text-p3 text-text-light md:text-h4"
+                        class="feature-description"
                     >
                         See what's new with the people closest to you.
                     </h3>
 
                     <a
                         href="how-it-works.html"
-                        class="btn-secondary mt-auto text-p3
-                               md:mt-space-6 md:px-space-4
-                               md:py-space-3 md:text-h4"
+                        class="btn-secondary feature-button"
                     >
                         Find out more
                     </a>
@@ -289,15 +276,13 @@
                 <!-- MOBILE LOGO -->
 
                 <div
-                    class="flex items-center justify-center
-                           rounded-button bg-primary-teal
-                           p-space-4 md:hidden"
+                    class="mobile-logo-card"
                 >
 
                     <img
                         src="assets/images/Keepsake_logo.png"
                         alt="Keepsake logo"
-                        class="h-auto w-full object-contain"
+                        class="mobile-logo-image"
                     >
 
                 </div>
@@ -447,49 +432,36 @@
                 <!-- STATISTIC 1 -->
 
                 <article
-                    class="col-span-4 flex flex-col
-                           overflow-hidden rounded-t-hero
-                           rounded-b-none bg-text-light
-                           dark:bg-primary-darkest"
-                >
+                    class="statistic-card">
 
-                    <div class="overflow-hidden">
+                    <div class="statistic-image-container">
 
                         <img
                             src="assets/images/statistic-1.jpg"
                             alt="Family looking at a tablet"
-                            class="block aspect-video w-full
-                                   rounded-t-hero object-cover
-                                   dark:saturate-50"
-                        >
+                            class="statistic-image">
 
                     </div>
 
                     <div
-                        class="flex flex-1 flex-col gap-space-4
-                               px-space-6 py-space-6"
-                    >
+                        class="statistic-content">
 
                         <h3
-                            class="ml-space-2 text-h3 font-bold
-                                   text-accent-deeporange md:text-h2"
-                        >
-                            3342<span class="ml-space-2 text-p1 font-normal md:text-h4">km</span>
+                            class="statistic-number">
+
+                            3342<span class="statistic-unit">km</span>
                         </h3>
 
                         <p
-                            class="text-p2 text-primary-teal
-                                   dark:text-primary-light md:text-h4"
-                        >
+                            class="statistic-description">
+
                             The average distance a modern family
                             spans worldwide.
                         </p>
 
                         <a
                             href="https://www.studyfinds.org/"
-                            class="mt-auto text-p3 text-primary-dark
-                                   underline underline-offset-4
-                                   dark:text-primary-light"
+                            class="statistic-source"
                         >
                             According to OnePoll's 2020 survey
                         </a>
@@ -501,49 +473,34 @@
                 <!-- STATISTIC 2 -->
 
                 <article
-                    class="col-span-4 flex flex-col
-                           overflow-hidden rounded-t-hero
-                           rounded-b-none bg-text-light
-                           dark:bg-primary-darkest"
-                >
+                    class="statistic-card">
 
-                    <div class="overflow-hidden">
+                    <div class="statistic-image-container">
 
                         <img
                             src="assets/images/statistic-2.jpg"
                             alt="Hands resting on a tree branch"
-                            class="block aspect-video w-full
-                                   rounded-t-hero object-cover
-                                   dark:saturate-50"
-                        >
+                            class="statistic-image">
 
                     </div>
 
                     <div
-                        class="flex flex-1 flex-col gap-space-4
-                               px-space-6 py-space-6"
-                    >
+                        class="statistic-content">
 
                         <h3
-                            class="ml-space-2 text-h3 font-bold
-                                   text-accent-deeporange md:text-h2"
-                        >
-                            1<span class="ml-space-2 text-p1 font-normal md:text-h4">in 4</span>
+                            class="statistic-number">
+                            1<span class="statistic-unit">in </span>4
                         </h3>
 
                         <p
-                            class="text-p2 text-primary-teal
-                                   dark:text-primary-light md:text-h4"
+                            class="statistic-description"
                         >
                             Older adults experience social isolation.
                         </p>
 
                         <a
                             href="https://www.who.int/"
-                            class="mt-auto text-p3 text-primary-dark
-                                   underline underline-offset-4
-                                   dark:text-primary-light"
-                        >
+                            class="statistic-source">
                             According to WHO's 2025 survey
                         </a>
 
@@ -554,50 +511,36 @@
                 <!-- STATISTIC 3 -->
 
                 <article
-                    class="col-span-4 flex flex-col
-                           overflow-hidden rounded-t-hero
-                           rounded-b-none bg-text-light
-                           dark:bg-primary-darkest"
-                >
+                    class="statistic-card">
 
-                    <div class="overflow-hidden">
+                    <div class="statistic-image-container">
 
                         <img
                             src="assets/images/statistic-3.jpg"
                             alt="Older woman smiling while looking at a phone"
-                            class="block aspect-video w-full
-                                   rounded-t-hero object-cover
-                                   dark:saturate-50"
+                            class="statistic-image"
                         >
 
                     </div>
 
                     <div
-                        class="flex flex-1 flex-col gap-space-4
-                               px-space-6 py-space-6"
-                    >
+                        class="statistic-content">
 
                         <h3
-                            class="ml-space-2 text-h3 font-bold
-                                   text-accent-deeporange md:text-h2"
+                            class="statistic-number"
                         >
-                            87<span class="ml-space-2 text-p1 font-normal md:text-h4">%</span>
+                            87<span class="statistic-unit">%</span>
                         </h3>
 
                         <p
-                            class="text-p2 text-primary-teal
-                                   dark:text-primary-light md:text-h4"
-                        >
+                            class="statistic-description">
                             The average distance a modern family
                             spans worldwide.
                         </p>
 
                         <a
                             href="https://www.oecd.org/"
-                            class="mt-auto text-p3 text-primary-dark
-                                   underline underline-offset-4
-                                   dark:text-primary-light"
-                        >
+                            class="statistic-source">
                             According to OECD's 2025 survey
                         </a>
 
@@ -614,36 +557,25 @@
     <!-- FOOTER -->
 
     <footer
-        class="flex w-full flex-col items-center
-               gap-space-10 bg-primary-teal
-               px-space-6 py-space-12
-               md:grid md:grid-cols-3 md:items-start
-               md:gap-x-space-10 md:gap-y-space-8
-               md:px-space-32 md:py-space-16"
-    >
+        class="footer">
 
         <!-- FOOTER TITLE -->
 
         <h2
-            class="text-h2 font-bold text-text-light
-                   md:col-span-3 md:row-start-1
-                   md:text-center md:text-h1"
-        >
+            class="footer-title">
             Keepsake
         </h2>
 
         <!-- FOOTER LINKS -->
 
-        <div class="grid w-full grid-cols-2 gap-space-6 md:contents">
+        <div class="footer-links">
 
             <!-- ABOUT LINKS -->
 
             <div
-                class="flex flex-col items-start gap-space-4
-                       md:col-start-1 md:row-start-2 md:gap-space-6"
-            >
+                class="footer-link-column footer-about">
 
-                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                <h3 class="footer-heading">
                     About us
                 </h3>
 
@@ -664,13 +596,9 @@
             <!-- SUPPORT LINKS -->
 
             <div
-                class="flex flex-col items-end gap-space-4
-                       text-right
-                       md:col-start-3 md:row-start-2
-                       md:gap-space-6"
-            >
+                class="footer-link-column footer-support">
 
-                <h3 class="text-h3 font-bold text-text-light md:text-h2">
+                <h3 class="footer-heading">
                     Support
                 </h3>
 
@@ -693,41 +621,32 @@
         <!-- FOOTER BRAND -->
 
         <div
-            class="flex w-full flex-col items-center
-                   gap-space-6
-                   md:col-start-2 md:row-start-2
-                   md:justify-start md:gap-space-16"
-        >
+            class="footer-brand">
 
             <img
                 src="assets/images/Keepsake_logo.png"
                 alt="Keepsake logo"
-                class="h-auto w-space-20 object-contain
-                       md:w-space-32"
-            >
+                class="footer-logo">
 
             <a href="get-started.html" class="btn w-full">
                 Sign up
             </a>
 
         </div>
-        <div
-        class="flex w-full flex-col items-center gap-space-6
-            md:col-span-3 md:row-start-3
-            md:relative md:flex-row md:justify-center">
+
+        <div class="footer-bottom">
 
         <!-- BACK TO TOP -->
 
         <a
             href="#"
-            class="btn-secondary w-auto px-space-8
-                md:mt-space-8 md:absolute md:left-0">
+            class="btn-secondary footer-back-to-top">
             Back to Top
         </a>
 
         <!-- COPYRIGHT -->
 
-        <p class="text-center text-p3 text-text-light">
+        <p class="footer-copyright">
             © 2025 Keepsake. All rights reserved.
         </p>
 

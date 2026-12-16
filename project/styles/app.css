@@ -167,6 +167,16 @@
     }
 }
 
+/* reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
 
     .btn-secondary {
         @apply flex items-center justify-center
@@ -216,7 +226,7 @@
             px-space-3 py-space-3
             md:flex-row md:items-center
             md:justify-between
-            md:px-space-6 md:py-space-4
+            md:px-space-6 md:py-space-4;
     }
 
     .nav-logo {
@@ -229,7 +239,7 @@
     .nav-link {
     @apply flex w-full flex-wrap items-center
            gap-x-space-6 gap-y-space-3
-           md:w-auto md:gap-space-12
+           md:w-auto md:gap-space-12;
     }
 
     .feature-card {
@@ -239,7 +249,71 @@
                p-space-4;
     }
 
-/* process */
+    /* FOOTER */
+    .footer {
+        @apply flex w-full flex-col items-center
+            gap-space-10 bg-primary-teal
+            px-space-6 py-space-12
+            md:grid md:grid-cols-3 md:items-start
+            md:gap-x-space-10 md:gap-y-space-8
+            md:px-space-32 md:py-space-16;
+    }
+
+    .footer-title {
+    @apply text-h2 font-bold text-text-light
+           md:col-span-3 md:row-start-1
+           md:text-center md:text-h1;
+    }
+
+    .footer-links {
+    @apply grid w-full grid-cols-2 gap-space-6 md:contents;
+    }
+
+    .footer-link-column {
+    @apply flex flex-col gap-space-4
+           md:gap-space-6;
+    }
+
+    .footer-about {
+    @apply items-start
+           md:col-start-1 md:row-start-2;
+    }
+
+    .footer-support {
+    @apply items-end text-right
+           md:col-start-3 md:row-start-2;
+    }
+
+    .footer-heading {
+    @apply text-h3 font-bold text-text-light md:text-h2;
+    }
+
+    .footer-brand {
+    @apply flex w-full flex-col items-center gap-space-6
+           md:col-start-2 md:row-start-2
+           md:justify-start md:gap-space-16;
+    }
+
+    .footer-logo {
+    @apply h-auto w-space-20 object-contain md:w-space-32;
+    }
+
+    .footer-bottom {
+    @apply flex w-full flex-col items-center gap-space-6
+           md:col-span-3 md:row-start-3
+           md:relative md:flex-row md:justify-center;
+    }
+
+    .footer-back-to-top {
+    @apply w-auto px-space-8
+           md:mt-space-8 md:absolute md:left-0;
+    }
+
+    .footer-copyright {
+        @apply text-center text-p3 text-text-light;
+    }
+
+/* PROCESS */
 
     /* margin on scroll so nav bar doesnt cut off heading */
     

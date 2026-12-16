@@ -1,12 +1,24 @@
 {
-  "name": "my-site",
-  "private": true,
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
   "scripts": {
-    "dev": "tailwindcss -i styles/app.css -o assets/app.css --watch",
-    "build": "tailwindcss -i styles/app.css -o assets/app.css --minify"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx @tailwindcss/cli -i ./styles/app.css -o ./docs/assets/app.css",
+    "dev": "npx @tailwindcss/cli -i ./styles/app.css -o ./docs/assets/app.css --watch"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "tw-prose": "^0.0.10"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "4.3.3",
-    "tailwindcss": "4.3.3"
+    "@tailwindcss/typography": "^0.5.16"
   }
 }

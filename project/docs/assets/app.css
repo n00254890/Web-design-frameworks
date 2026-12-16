@@ -59,6 +59,7 @@
     --spacing-space-10: 40px;
     --spacing-space-12: 48px;
     --spacing-space-16: 64px;
+    --spacing-space-20: 80px;
     --spacing-space-32: 128px;
     --radius-button: 24px;
     --container-site: 1200px;
@@ -502,6 +503,167 @@
     border-radius: var(--radius-button);
     background-color: var(--color-primary-teal);
     padding: var(--spacing-space-4);
+  }
+  .footer {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-space-10);
+    background-color: var(--color-primary-teal);
+    padding-inline: var(--spacing-space-6);
+    padding-block: var(--spacing-space-12);
+    @media (width >= 48rem) {
+      display: grid;
+    }
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    @media (width >= 48rem) {
+      align-items: flex-start;
+    }
+    @media (width >= 48rem) {
+      column-gap: var(--spacing-space-10);
+    }
+    @media (width >= 48rem) {
+      row-gap: var(--spacing-space-8);
+    }
+    @media (width >= 48rem) {
+      padding-inline: var(--spacing-space-32);
+    }
+    @media (width >= 48rem) {
+      padding-block: var(--spacing-space-16);
+    }
+  }
+  .footer-title {
+    font-size: var(--text-h2);
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-light);
+    @media (width >= 48rem) {
+      grid-column: span 3 / span 3;
+    }
+    @media (width >= 48rem) {
+      grid-row-start: 1;
+    }
+    @media (width >= 48rem) {
+      text-align: center;
+    }
+    @media (width >= 48rem) {
+      font-size: var(--text-h1);
+    }
+  }
+  .footer-links {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-space-6);
+    @media (width >= 48rem) {
+      display: contents;
+    }
+  }
+  .footer-link-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-space-4);
+    @media (width >= 48rem) {
+      gap: var(--spacing-space-6);
+    }
+  }
+  .footer-about {
+    align-items: flex-start;
+    @media (width >= 48rem) {
+      grid-column-start: 1;
+    }
+    @media (width >= 48rem) {
+      grid-row-start: 2;
+    }
+  }
+  .footer-support {
+    align-items: flex-end;
+    text-align: right;
+    @media (width >= 48rem) {
+      grid-column-start: 3;
+    }
+    @media (width >= 48rem) {
+      grid-row-start: 2;
+    }
+  }
+  .footer-heading {
+    font-size: var(--text-h3);
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-light);
+    @media (width >= 48rem) {
+      font-size: var(--text-h2);
+    }
+  }
+  .footer-brand {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-space-6);
+    @media (width >= 48rem) {
+      grid-column-start: 2;
+    }
+    @media (width >= 48rem) {
+      grid-row-start: 2;
+    }
+    @media (width >= 48rem) {
+      justify-content: flex-start;
+    }
+    @media (width >= 48rem) {
+      gap: var(--spacing-space-16);
+    }
+  }
+  .footer-logo {
+    height: auto;
+    width: var(--spacing-space-20);
+    object-fit: contain;
+    @media (width >= 48rem) {
+      width: var(--spacing-space-32);
+    }
+  }
+  .footer-bottom {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-space-6);
+    @media (width >= 48rem) {
+      position: relative;
+    }
+    @media (width >= 48rem) {
+      grid-column: span 3 / span 3;
+    }
+    @media (width >= 48rem) {
+      grid-row-start: 3;
+    }
+    @media (width >= 48rem) {
+      flex-direction: row;
+    }
+    @media (width >= 48rem) {
+      justify-content: center;
+    }
+  }
+  .footer-back-to-top {
+    width: auto;
+    padding-inline: var(--spacing-space-8);
+    @media (width >= 48rem) {
+      position: absolute;
+    }
+    @media (width >= 48rem) {
+      left: 0px;
+    }
+    @media (width >= 48rem) {
+      margin-top: var(--spacing-space-8);
+    }
+  }
+  .footer-copyright {
+    text-align: center;
+    font-size: var(--text-p3);
+    color: var(--color-text-light);
   }
   html {
     scroll-behavior: smooth;
